@@ -1,0 +1,4128 @@
+{
+ "brief": null,
+ "date": "2026-12-21",
+ "health": {
+  "mcp": {
+   "bootstrap": false,
+   "date": "2026-12-21",
+   "entities": 101172,
+   "error": null,
+   "events": 5137,
+   "last_ok": "2026-12-21",
+   "ok": true
+  },
+  "models": {
+   "bootstrap": false,
+   "date": "2026-12-21",
+   "entities": 484,
+   "error": null,
+   "events": 44,
+   "last_ok": "2026-12-21",
+   "ok": true
+  },
+  "packages": {
+   "bootstrap": false,
+   "date": "2026-12-21",
+   "entities": 68,
+   "error": null,
+   "events": 12,
+   "last_ok": "2026-12-21",
+   "ok": true
+  },
+  "reliability": {
+   "bootstrap": false,
+   "date": "2026-12-21",
+   "entities": 350,
+   "error": null,
+   "events": 3,
+   "last_ok": "2026-12-21",
+   "ok": true
+  },
+  "teams": {
+   "bootstrap": false,
+   "date": "2026-12-21",
+   "entities": 126,
+   "error": null,
+   "events": 0,
+   "last_ok": "2026-12-21",
+   "ok": true
+  }
+ },
+ "signals": [
+  {
+   "date": "2026-12-21",
+   "detail": "",
+   "items": [
+    {
+     "label": "DeepSeek: DeepSeek V4.1 Flash",
+     "note": "1048K ctx · $0.13/$0.59 per M tokens",
+     "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash"
+    }
+   ],
+   "kind": "price_change",
+   "lane": "models",
+   "org": "deepseek",
+   "score": 14.0,
+   "title": "DeepSeek: DeepSeek V4.1 Flash: input raised 160% ($0.05 → $0.13) and output raised 23% ($0.48 → $0.59) per M tokens"
+  },
+  {
+   "date": "2026-12-21",
+   "detail": "",
+   "items": [
+    {
+     "label": "Google: Gemma 3 27B",
+     "note": "131K ctx · $0.08/$0.16 per M tokens",
+     "url": "https://openrouter.ai/google/gemma-3-27b-it"
+    }
+   ],
+   "kind": "price_change",
+   "lane": "models",
+   "org": "google",
+   "score": 11.44,
+   "title": "Google: Gemma 3 27B: output cut 64% ($0.45 → $0.16) per M tokens"
+  },
+  {
+   "date": "2026-12-21",
+   "detail": "",
+   "items": [
+    {
+     "label": "Elevated errors and latency across several APIs",
+     "note": "",
+     "url": "https://status.openai.com"
+    }
+   ],
+   "kind": "incident",
+   "lane": "reliability",
+   "org": "openai",
+   "score": 10.7,
+   "title": "OpenAI: Elevated errors and latency across several APIs (major impact, 162 min)"
+  },
+  {
+   "date": "2026-12-21",
+   "detail": "",
+   "items": [
+    {
+     "label": "Qwen: Qwen3.5-35B-A3B",
+     "note": "262K ctx · $0.065/$0.75 per M tokens",
+     "url": "https://openrouter.ai/qwen/qwen3.5-35b-a3b"
+    }
+   ],
+   "kind": "price_change",
+   "lane": "models",
+   "org": "qwen",
+   "score": 10.67,
+   "title": "Qwen: Qwen3.5-35B-A3B: input cut 57% ($0.15 → $0.065) and output cut 25% ($1 → $0.75) per M tokens"
+  },
+  {
+   "date": "2026-12-21",
+   "detail": "",
+   "items": [
+    {
+     "label": "Qwen: Qwen3 235B A22B Instruct 2507",
+     "note": "262K ctx · $0.14/$0.8 per M tokens",
+     "url": "https://openrouter.ai/qwen/qwen3-235b-a22b-2507"
+    }
+   ],
+   "kind": "price_change",
+   "lane": "models",
+   "org": "qwen",
+   "score": 10.56,
+   "title": "Qwen: Qwen3 235B A22B Instruct 2507: input raised 56% ($0.09 → $0.14) and output raised 45% ($0.55 → $0.8) per M tokens"
+  },
+  {
+   "date": "2026-12-21",
+   "detail": "",
+   "items": [
+    {
+     "label": "MiniMax: MiniMax M3.1 Flash",
+     "note": "1048K ctx · $0.075/$0.3 per M tokens",
+     "url": "https://openrouter.ai/minimax/minimax-m3.1-flash"
+    }
+   ],
+   "kind": "price_change",
+   "lane": "models",
+   "org": "minimax",
+   "score": 10.0,
+   "title": "MiniMax: MiniMax M3.1 Flash: input cut 50% ($0.15 → $0.075) and output cut 50% ($0.6 → $0.3) per M tokens"
+  },
+  {
+   "date": "2026-12-21",
+   "detail": "1290 hosted, 197 local packages, 33 both; 1153 from domain-verified publishers.",
+   "items": [],
+   "kind": "mcp_volume",
+   "lane": "mcp",
+   "org": null,
+   "score": 10,
+   "title": "1617 new MCP servers today"
+  },
+  {
+   "date": "2026-12-21",
+   "detail": "The Power BI Authoring MCP server lets an AI agent create and change Power BI semantic models.",
+   "items": [
+    {
+     "label": "Power BI Authoring MCP Server (Hosted) (com.microsoft/powerbi-authoring-remote)",
+     "note": "The Power BI Authoring MCP server lets an AI agent create and change Power BI semantic models.",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.microsoft/powerbi-authoring-remote"
+    }
+   ],
+   "kind": "official_server",
+   "lane": "mcp",
+   "org": "microsoft",
+   "score": 10,
+   "title": "com.microsoft published 1 MCP server today: Power BI Authoring MCP Server (Hosted)"
+  },
+  {
+   "date": "2026-12-21",
+   "detail": "",
+   "items": [
+    {
+     "label": "Qwen: Qwen3.8 27B (TEE)",
+     "note": "262K ctx · $0.04/$1.25 per M tokens",
+     "url": "https://openrouter.ai/qwen/qwen3.8-27b:tee"
+    }
+   ],
+   "kind": "price_change",
+   "lane": "models",
+   "org": "qwen",
+   "score": 9.67,
+   "title": "Qwen: Qwen3.8 27B (TEE): input cut 47% ($0.075 → $0.04) and output cut 20% ($1.56 → $1.25) per M tokens"
+  },
+  {
+   "date": "2026-12-21",
+   "detail": "",
+   "items": [
+    {
+     "label": "Z.ai: GLM 5.1 (TEE)",
+     "note": "202K ctx · $1.25/$4 per M tokens",
+     "url": "https://openrouter.ai/z-ai/glm-5.1:tee"
+    }
+   ],
+   "kind": "price_change",
+   "lane": "models",
+   "org": "z-ai",
+   "score": 8.56,
+   "title": "Z.ai: GLM 5.1 (TEE): input raised 33% ($0.94 → $1.25) and output raised 36% ($2.95 → $4) per M tokens"
+  },
+  {
+   "date": "2026-12-21",
+   "detail": "",
+   "items": [
+    {
+     "label": "Google: Gemma 4 26B A4B ",
+     "note": "262K ctx · $0.075/$0.225 per M tokens",
+     "url": "https://openrouter.ai/google/gemma-4-26b-a4b-it"
+    }
+   ],
+   "kind": "price_change",
+   "lane": "models",
+   "org": "google",
+   "score": 8.33,
+   "title": "Google: Gemma 4 26B A4B : output raised 33% ($0.1688 → $0.225) per M tokens"
+  },
+  {
+   "date": "2026-12-21",
+   "detail": "com.radarbg (156), dev.mayleaf (120), io.sslip.224.106.8.185.4eok (78), com.unitcostlab.api (38), com.tenhatch (10), com.aigamenavi (9), com.orbitechllc (8), com.a2awire (7). Bulk publishers (10+ servers): com.radarbg, dev.mayleaf, io.sslip.224.106.8.185.4eok, com.unitcostlab.api, com.tenhatch.",
+   "items": [
+    {
+     "label": "com.radarbg: Radar 24/7 Finance & Compliance Poller MCP: XRechnung/IBAN/VAT/KYB watchdog ($5 Pass), Radar 24/7 Poller MCP: run deterministic APIs on cron, get change alerts ($5 Pass), Radar Agent MCP Server Health Audit MCP: 24/7 uptime & tools diff ($5 Pass)",
+     "note": "156 servers",
+     "url": "https://github.com/Radarbg/radar-mcp-server"
+    },
+    {
+     "label": "dev.mayleaf: A11yAudit, AdSpendLeak, AIActKit",
+     "note": "120 servers",
+     "url": "https://github.com/mayleaf/a11yaudit"
+    },
+    {
+     "label": "io.sslip.224.106.8.185.4eok: 8D CAPA & Nonconformance Report Generator (IATF 16949 / ISO 9001), Academic Manuscript Copy-Editor & Journal Readiness MCP, Meta & LinkedIn Ad Creative Fatigue MCP",
+     "note": "78 servers",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=io.sslip.224.106.8.185.4eok/8d-capa-mcp"
+    },
+    {
+     "label": "com.unitcostlab.api: B2B Agency & Outsourcing Vendor Credibility Audit | UnitCostLab, US Auto Lease vs Buy 36-Month TCO Underwriter | UnitCostLab, B2B Enterprise Account Attack Brief | UnitCostLab",
+     "note": "38 servers",
+     "url": "https://github.com/unitcostlab/unitcostlab-meta-api"
+    },
+    {
+     "label": "com.tenhatch: AIHiringNotices, CertRenewalAgent, ForestClerk EUDR checks",
+     "note": "10 servers",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.tenhatch/aihiringnotices"
+    },
+    {
+     "label": "com.aigamenavi: ドラクエII（SFC）攻略, ドラクエI（SFC）攻略, ドラクエIII（SFC）攻略",
+     "note": "9 servers",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.aigamenavi/akuryo"
+    },
+    {
+     "label": "com.orbitechllc: Orbitech ClearScreen — Multi-Jurisdiction Sanctions & Exclusions MCP Server, Orbitech DomainPosture — Vendor Domain Email, DNSSEC & TLS Security MCP Server, Orbitech EdgarPulse — SEC EDGAR XBRL Financial Extraction MCP Server",
+     "note": "8 servers",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.orbitechllc/clear-screen"
+    },
+    {
+     "label": "com.a2awire: Bounty Walk ETH 5-Minute Tip 1221, TESTNET [kev-2026w52] Forecast card: 4 questions, TESTNET [kev-2026w52] Will CVE-2025-0258 be added to the CISA Known Exploited Vulnerabilities (KEV) ",
+     "note": "7 servers",
+     "url": "https://github.com/ee324/a2awire"
+    },
+    {
+     "label": "site.chatgpt.tripleelk64.agent-field-lab: AgentReady, ApprovalGate, BudgetLock",
+     "note": "7 servers",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=site.chatgpt.tripleelk64.agent-field-lab/agentready"
+    },
+    {
+     "label": "co.riftpoint: AI Search Readiness Auditor: llms.txt, GEO & AI Crawler Check, ATS Jobs Feed (Greenhouse, Lever, Ashby, Workable, Workday), Bulk PageSpeed & Core Web Vitals: Lighthouse",
+     "note": "5 servers",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=co.riftpoint/ai-search-readiness"
+    },
+    {
+     "label": "com.x402router: x402 Agent-Ops MCP — 16-Point x402/Bazaar Validator & LLM FinOps, x402 DeFi-Shield MCP — 8-DEX Safe-Swap, TX Firewall & Anti-Rug, x402 EU-OpenData MCP — EC VIES VAT, ECB Euribor/FX, PVPC & BOE",
+     "note": "5 servers",
+     "url": "https://github.com/vance-engine/x402-agent-ops-mcp"
+    },
+    {
+     "label": "com.zhiyuanv: AIGC Check & AI Detector · AigcCheck, Software Copyright & Source Code · CopyReg, Thesis Defense PPT & Slides · DefenseDeck",
+     "note": "5 servers",
+     "url": "https://github.com/gifts1912/aigc-check-ai-detector-aigccheck"
+    },
+    {
+     "label": "de.schenkberater: Adventskalenderberater, Geburtstagsberater, Kalenderberater",
+     "note": "5 servers",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=de.schenkberater/adventskalender"
+    },
+    {
+     "label": "com.bodyguardhealthsystems: BodyGuard AI Visibility Check, BodyGuard Front Desk Check, BodyGuard Website Grader",
+     "note": "3 servers",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.bodyguardhealthsystems/ai-visibility-check"
+    },
+    {
+     "label": "com.socialrows: Twitter (X) Scraper MCP Server by SocialRows, YouTube Scraper MCP Server by SocialRows, YouTube Transcript MCP Server by SocialRows",
+     "note": "3 servers",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.socialrows/twitter-scraper-mcp"
+    },
+    {
+     "label": "dev.pages.shipvet-hub: Agent Live Oracle — 21 Real-Time World-State & FinReg MCP Tools (x402), Env Vault Doctor .env & MCP Secret Auditor, RAGClean Pre-Ingestion Firewall & Poisoning Auditor",
+     "note": "3 servers",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=dev.pages.shipvet-hub/agent-live-oracle"
+    },
+    {
+     "label": "fr.nidobyte: TP-Link Omada, TP-Link Omada Network, Synology",
+     "note": "3 servers",
+     "url": "https://github.com/MrTh0m/mcp-bundles"
+    },
+    {
+     "label": "ai.40rty: AgentIQ Audit, 40rty documentation",
+     "note": "2 servers",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.40rty/audit"
+    },
+    {
+     "label": "ai.astrocodex: AstroCodex: My Charts, AstroCodex Astrology Engine",
+     "note": "2 servers",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.astrocodex/charts"
+    },
+    {
+     "label": "ai.oversia: Free EU AI Act checker: does it apply, what it costs, Oversia: AI agent approval, ask before your AI buys",
+     "note": "2 servers",
+     "url": "https://github.com/sentinel-governance/oversia-mcp"
+    },
+    {
+     "label": "ai.tryelip: Elip for Hiring, Elip for Jobs",
+     "note": "2 servers",
+     "url": "https://github.com/tryTejasAI/elip-plugin"
+    },
+    {
+     "label": "ai.wular: Wular Auth, Wular Coder",
+     "note": "2 servers",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.wular/auth"
+    },
+    {
+     "label": "br.com.trilhahub: Trilha HUB, Trilha Invoice",
+     "note": "2 servers",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=br.com.trilhahub/financial"
+    },
+    {
+     "label": "codes.sealqr: SealQR account, SealQR QR tools",
+     "note": "2 servers",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=codes.sealqr/account"
+    },
+    {
+     "label": "com.astoraholding: Astorax Games, Spots Maroc",
+     "note": "2 servers",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.astoraholding/games"
+    },
+    {
+     "label": "com.elevatestudionetwork: Elevate Studio Network, Elevate studio finder",
+     "note": "2 servers",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.elevatestudionetwork/elevate"
+    },
+    {
+     "label": "com.epasscard: EpassCard API: wallet pass API docs, EpassCard: Apple Wallet and Google Wallet passes",
+     "note": "2 servers",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.epasscard/wallet-pass-api"
+    },
+    {
+     "label": "com.jobboardawards: Job Board Awards, Job Board Awards (Owner)",
+     "note": "2 servers",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.jobboardawards/mcp"
+    },
+    {
+     "label": "com.spineworkspace: Spine Network, Spine Network MCP (Public Edge)",
+     "note": "2 servers",
+     "url": "https://github.com/Spineorg/spineworkspace-live-1"
+    },
+    {
+     "label": "com.violetorb: DialVeto, TextVeto — A2P 10DLC, SHAFT-C, Carrier-Filter & GSM-7 SMS Compliance Gate",
+     "note": "2 servers",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.violetorb/dialveto"
+    },
+    {
+     "label": "dev.agent-utils: Agent Utils: dev tools, Agent Utils: web tools",
+     "note": "2 servers",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=dev.agent-utils/dev-tools"
+    },
+    {
+     "label": "dev.tn3w: Internet research, User agent check",
+     "note": "2 servers",
+     "url": "https://github.com/tn3w/iplore"
+    },
+    {
+     "label": "il.co.firstly: Firstly GEO tools, Firstly GEO guides",
+     "note": "2 servers",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=il.co.firstly/mcp"
+    },
+    {
+     "label": "io.pulseagent: PulseAgent AI Buyer Readiness (AX) Audit, PulseAgent Agentic MarTech Workspace",
+     "note": "2 servers",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=io.pulseagent/ax-remediation"
+    },
+    {
+     "label": "org.prooflines: FLOP Testnet status (Prooflines), Monad Network Intelligence",
+     "note": "2 servers",
+     "url": "https://github.com/ColinkaMir/flop-testnet-mcp"
+    },
+    {
+     "label": "ai.agenternet: Agenternet",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.agenternet/agenternet"
+    },
+    {
+     "label": "ai.aivideomaker: AI Video Maker",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.aivideomaker/ai-video-maker"
+    },
+    {
+     "label": "ai.allgas: allgas",
+     "note": "1 server",
+     "url": "https://github.com/allgas-ai/allgas-gemini-extension"
+    },
+    {
+     "label": "ai.atlaspad: AtlasPad",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.atlaspad/atlaspad"
+    },
+    {
+     "label": "ai.botchi: Botchi",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.botchi/botchi"
+    },
+    {
+     "label": "ai.callcast: CallCast",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.callcast/callcast"
+    },
+    {
+     "label": "ai.cloudpi: CloudPi MCP",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.cloudpi/mcp"
+    },
+    {
+     "label": "ai.cpabrain: CPA Brain",
+     "note": "1 server",
+     "url": "https://github.com/nagax-k/accounting-harness-plugin"
+    },
+    {
+     "label": "ai.cryptoia: CryptoIA",
+     "note": "1 server",
+     "url": "https://github.com/ivanontech/cryptoia-mcp"
+    },
+    {
+     "label": "ai.dashpad: Dashpad",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.dashpad/dashpad"
+    },
+    {
+     "label": "ai.enji.guard: Enji Guard",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.enji.guard/enji-guard"
+    },
+    {
+     "label": "ai.gaibra: GAIBRA",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.gaibra/gaibra"
+    },
+    {
+     "label": "ai.getzolt: Zolt: fact-check social posts before they go out",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.getzolt/zolt"
+    },
+    {
+     "label": "ai.hanria: openrelay-verify",
+     "note": "1 server",
+     "url": "https://github.com/HANRIA-AI/openrelay-mcp-bridge"
+    },
+    {
+     "label": "ai.human-memory.understanding: Understanding Map",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.human-memory.understanding/map"
+    },
+    {
+     "label": "ai.imkon: Imkon AI",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.imkon/imkon"
+    },
+    {
+     "label": "ai.jacqui: Jacqui",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.jacqui/jacqui"
+    },
+    {
+     "label": "ai.jako: Jako public documentation",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.jako/docs"
+    },
+    {
+     "label": "ai.jointlens: JointLens",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.jointlens/jointlens"
+    },
+    {
+     "label": "ai.kxo: KXO AI",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.kxo/kxo-ai"
+    },
+    {
+     "label": "ai.lovedby: LovedByAI",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.lovedby/lovedbyai"
+    },
+    {
+     "label": "ai.macronomix: Macronomix",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.macronomix/macronomix"
+    },
+    {
+     "label": "ai.nanomasters: Nano Masters AI",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.nanomasters/nano-masters-ai"
+    },
+    {
+     "label": "ai.ogir.app: OGIR",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.ogir.app/ogir"
+    },
+    {
+     "label": "ai.patternful: Patternful",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.patternful/patternful"
+    },
+    {
+     "label": "ai.payven.fees: Payven Fee Analyzer",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.payven.fees/payven-fee-analyzer"
+    },
+    {
+     "label": "ai.picsha: Picsha Folder Ingest",
+     "note": "1 server",
+     "url": "https://github.com/picsha-ai/mcp-server-folder-ingest"
+    },
+    {
+     "label": "ai.proofreaderpro: ProofreaderPro AI Humanizer",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.proofreaderpro/humanizer"
+    },
+    {
+     "label": "ai.rawtime: Raw Time",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.rawtime/rawtime"
+    },
+    {
+     "label": "ai.reelato: Reelato",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.reelato/reelato"
+    },
+    {
+     "label": "ai.saltfish: Saltfish Video",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.saltfish/video"
+    },
+    {
+     "label": "ai.sessiontwin: Session Twin",
+     "note": "1 server",
+     "url": "https://github.com/michaltopch1-bit/sessiontwin"
+    },
+    {
+     "label": "ai.skinify: Skinify: Skincare Shop (Tunisia only)",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.skinify/shop"
+    },
+    {
+     "label": "ai.spaise: SPAISE.",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.spaise/job-finder"
+    },
+    {
+     "label": "ai.tempio: Tempio",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.tempio/ads"
+    },
+    {
+     "label": "ai.textpulse: TextPulse AI Humanizer",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.textpulse/humanizer"
+    },
+    {
+     "label": "ai.todai.lokalplan-mcp: Lokalplan-MCP",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.todai.lokalplan-mcp/lokalplan"
+    },
+    {
+     "label": "ai.webevo: WebEvo Website Audit",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.webevo/mcp"
+    },
+    {
+     "label": "ai.wildcrane: WildCrane",
+     "note": "1 server",
+     "url": "https://github.com/wildcrane-ai/wildcrane"
+    },
+    {
+     "label": "ai.ypai.learn: YPAI Learn",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.ypai.learn/courses"
+    },
+    {
+     "label": "app.adgent: Adgent",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=app.adgent/adgent"
+    },
+    {
+     "label": "app.aljazari: Jazari",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=app.aljazari/jazari"
+    },
+    {
+     "label": "app.backify: Backify",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=app.backify/mcp"
+    },
+    {
+     "label": "app.bestmacapps: Best Mac Apps",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=app.bestmacapps/best-mac-apps"
+    },
+    {
+     "label": "app.caresheet: caresheet",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=app.caresheet/caresheet"
+    },
+    {
+     "label": "app.cliprise: Cliprise",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=app.cliprise/cliprise"
+    },
+    {
+     "label": "app.cloudish.sable-kite-check: Base Feed Check by Sable Kite",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=app.cloudish.sable-kite-check/base-feed-check"
+    },
+    {
+     "label": "app.datetwo: DateTwo",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=app.datetwo/datetwo"
+    },
+    {
+     "label": "app.dockhaus: Dockhaus",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=app.dockhaus/dockhaus"
+    },
+    {
+     "label": "app.horcrux: Horcrux",
+     "note": "1 server",
+     "url": "https://github.com/Dropout-Studio-Co/horcrux"
+    },
+    {
+     "label": "app.imagelayer: ImageLayer",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=app.imagelayer/imagelayer"
+    },
+    {
+     "label": "app.keyshifter: KeyShifter",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=app.keyshifter/keyshifter"
+    },
+    {
+     "label": "app.makeitmindful: Make It Mindful",
+     "note": "1 server",
+     "url": "https://github.com/xBenJamminx/make-it-mindful-app"
+    },
+    {
+     "label": "app.naymo: Naymo",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=app.naymo/naymo"
+    },
+    {
+     "label": "app.netlify.kinetik-agents: KINETIK GPU Optimizer",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=app.netlify.kinetik-agents/gpu-optimizer"
+    },
+    {
+     "label": "app.netlify.x402hub-402: x402hub",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=app.netlify.x402hub-402/x402hub"
+    },
+    {
+     "label": "app.onnook: Nook",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=app.onnook/nook"
+    },
+    {
+     "label": "app.postard: Postard",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=app.postard/mcp"
+    },
+    {
+     "label": "app.print: Print.App",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=app.print/printapp"
+    },
+    {
+     "label": "app.procspy: ProcSpy",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=app.procspy/procspy"
+    },
+    {
+     "label": "app.pulsy: Pulsy Protocols",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=app.pulsy/protocols"
+    },
+    {
+     "label": "app.rendrr: Companion",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=app.rendrr/companion"
+    },
+    {
+     "label": "app.schedulix: Schedulix",
+     "note": "1 server",
+     "url": "https://github.com/jcooley8/Schedulix"
+    },
+    {
+     "label": "app.thebinding: The Binding",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=app.thebinding/the-binding"
+    },
+    {
+     "label": "app.timeclerk: Timeclerk",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=app.timeclerk/timeclerk"
+    },
+    {
+     "label": "app.vercel.cropframe-tools: cropframe",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=app.vercel.cropframe-tools/cropframe"
+    },
+    {
+     "label": "app.yapkin: Yapkin",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=app.yapkin/yapkin"
+    },
+    {
+     "label": "app.zuiio: Zuiio",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=app.zuiio/zuiio"
+    },
+    {
+     "label": "ar.cubrite: Cubrite: prepagas y sociedades en Argentina",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=ar.cubrite/cubrite"
+    },
+    {
+     "label": "bid.shlf: Shelf book catalogue",
+     "note": "1 server",
+     "url": "https://github.com/shelf-books/site"
+    },
+    {
+     "label": "biz.consigliere: Honest Polygon: pay per check (x402)",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=biz.consigliere/honest-polygon-x402"
+    },
+    {
+     "label": "br.app.mgperfumes: M&G Perfumes",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=br.app.mgperfumes/perfumes"
+    },
+    {
+     "label": "br.com.cnewyork: CNEWYORK.COM.BR",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=br.com.cnewyork/catalog"
+    },
+    {
+     "label": "br.com.leiaantes: Leia Antes",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=br.com.leiaantes/livros"
+    },
+    {
+     "label": "br.com.usebriggs: BRIGGS Meetings",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=br.com.usebriggs/meetings"
+    },
+    {
+     "label": "br.ia.nexocfo.ferramentas: NexoCFO · Calculadoras financeiras",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=br.ia.nexocfo.ferramentas/calculadoras"
+    },
+    {
+     "label": "build.infill: Infill",
+     "note": "1 server",
+     "url": "https://github.com/infillbuild/infill"
+    },
+    {
+     "label": "capital.sophon: Sophon Capital",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=capital.sophon/sophon-capital"
+    },
+    {
+     "label": "cc.ai-systems.100mile: 100 Mile Supply: ultramarathon race finder",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=cc.ai-systems.100mile/race-finder"
+    },
+    {
+     "label": "cc.ai-systems.epa608: 608 Prep: EPA 608 practice questions",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=cc.ai-systems.epa608/practice-test"
+    },
+    {
+     "label": "cc.ai-systems.fieldpt: FieldPT: refrigerant PT chart, superheat and subcooling",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=cc.ai-systems.fieldpt/pt-chart"
+    },
+    {
+     "label": "cc.kitaby: Kitaby Quran",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=cc.kitaby/quran"
+    },
+    {
+     "label": "chat.thoughtful: Thoughtful",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=chat.thoughtful/thoughtful"
+    },
+    {
+     "label": "cloud.unitary: Unitary",
+     "note": "1 server",
+     "url": "https://github.com/team-unitary/unitary-mcp"
+    },
+    {
+     "label": "cn.com.wantobuy: Wantobuy Full-Commerce MCP",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=cn.com.wantobuy/full-commerce"
+    },
+    {
+     "label": "co.cnc-llc.aviationrelay: AviationRelay",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=co.cnc-llc.aviationrelay/aviationrelay"
+    },
+    {
+     "label": "co.frui: Frui",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=co.frui/frui"
+    },
+    {
+     "label": "co.kolaj: Kolaj",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=co.kolaj/kolaj"
+    },
+    {
+     "label": "co.millio: millio",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=co.millio/millio"
+    },
+    {
+     "label": "co.underbook: Underbook hotel price check",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=co.underbook/hotel-prices"
+    },
+    {
+     "label": "co.unwrite: Unwrite tools",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=co.unwrite/tools"
+    },
+    {
+     "label": "com.1001talks: 1001 Talks",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.1001talks/talks"
+    },
+    {
+     "label": "com.aalhad.www: Aalhad Chandewar: Salesforce and AI project intake",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.aalhad.www/project-intake"
+    },
+    {
+     "label": "com.abliteratedgateway: Abliterated Gateway",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.abliteratedgateway/mcp"
+    },
+    {
+     "label": "com.acikilac: Açık İlaç",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.acikilac/acikilac"
+    },
+    {
+     "label": "com.agentikapi: AgentikAPI",
+     "note": "1 server",
+     "url": "https://github.com/productshiv/agentikapis"
+    },
+    {
+     "label": "com.agentikarena: Agentik Arena",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.agentikarena/arena"
+    },
+    {
+     "label": "com.agentreadyreport: Agent Ready Report",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.agentreadyreport/checker"
+    },
+    {
+     "label": "com.agilegrowthlabs: The AGL AI Operating System",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.agilegrowthlabs/ai-os-workspace"
+    },
+    {
+     "label": "com.aivoicecalc: AI Voice & Video Pricing Calculator",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.aivoicecalc/calculator"
+    },
+    {
+     "label": "com.aiwagerpro: AIWagerPro",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.aiwagerpro/aiwagerpro"
+    },
+    {
+     "label": "com.alignbid: AlignBid",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.alignbid/alignbid"
+    },
+    {
+     "label": "com.allowonly.www: AllowOnly",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.allowonly.www/gateway"
+    },
+    {
+     "label": "com.amplychat: Amplychat",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.amplychat/amplychat"
+    },
+    {
+     "label": "com.anewfn: aNEWfn Market Data",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.anewfn/market-data"
+    },
+    {
+     "label": "com.anvlo: Anvlo Deterministic Utility Platform",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.anvlo/anvlo"
+    },
+    {
+     "label": "com.aseelapp: Aseel",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.aseelapp/aseel"
+    },
+    {
+     "label": "com.askmywearable: Ask My Wearable",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.askmywearable/mcp"
+    },
+    {
+     "label": "com.astroanglers: Astro Anglers",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.astroanglers/astro-anglers"
+    },
+    {
+     "label": "com.atalikuyumculuk: Atalı Kuyumculuk",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.atalikuyumculuk/katalog"
+    },
+    {
+     "label": "com.autonolab: Autonolab Creator Tools",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.autonolab/creator-tools"
+    },
+    {
+     "label": "com.avintph: Smart Storage by AVIntelligence",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.avintph/smart-storage"
+    },
+    {
+     "label": "com.backlinkvet: mcp",
+     "note": "1 server",
+     "url": "https://github.com/backlinkvet/backlinkvet-mcp"
+    },
+    {
+     "label": "com.baidu.supplier: Baidu Supplier (GLOBAL FACTORY)",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.baidu.supplier/mcp"
+    },
+    {
+     "label": "com.basshawk: BassHawk",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.basshawk/basshawk"
+    },
+    {
+     "label": "com.batchbanana: Batch Banana",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.batchbanana/batch-banana"
+    },
+    {
+     "label": "com.beforeshare: BeforeShare Metadata Remover",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.beforeshare/metadata-remover"
+    },
+    {
+     "label": "com.begapunk: Begapunk Rotary Union Selector",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.begapunk/rotary-union-selector"
+    },
+    {
+     "label": "com.bestneoclouds: Best Neoclouds GPU prices",
+     "note": "1 server",
+     "url": "https://github.com/Dani-Onil/gpu-cloud-prices"
+    },
+    {
+     "label": "com.bidhistorydata: Bid History",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.bidhistorydata/bid-history"
+    },
+    {
+     "label": "com.bingeseries: BingeSeries",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.bingeseries/bingeseries"
+    },
+    {
+     "label": "com.biosked: Momentum by BioSked · Physician Scheduling Simulator",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.biosked/momentum-preview"
+    },
+    {
+     "label": "com.biotraxion: Biotraxion",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.biotraxion/biotraxion"
+    },
+    {
+     "label": "com.bjjcharts: BJJCharts",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.bjjcharts/bjjcharts"
+    },
+    {
+     "label": "com.boardshell: Boardshell",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.boardshell/boardshell"
+    },
+    {
+     "label": "com.boatstorageradar: BoatStorageRadar MCP",
+     "note": "1 server",
+     "url": "https://github.com/cesarschiavoni/boat-storage-radar-mcp"
+    },
+    {
+     "label": "com.brainwireia: Brainwire",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.brainwireia/brainwire"
+    },
+    {
+     "label": "com.brand9signs: Brand 9 Signs Shop",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.brand9signs/shop"
+    },
+    {
+     "label": "com.bricksales: Brick Sales",
+     "note": "1 server",
+     "url": "https://github.com/FormulaB/BrickSales"
+    },
+    {
+     "label": "com.bricksandyield: Bricks & Yield UK Property Calculators",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.bricksandyield/uk-property-calculators"
+    },
+    {
+     "label": "com.brioi: Brioi AI Gateway MCP",
+     "note": "1 server",
+     "url": "https://github.com/brioi-ai/brioi-mcp"
+    },
+    {
+     "label": "com.business-expansion: Business Expansion Payment Solutions",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.business-expansion/payment-solutions"
+    },
+    {
+     "label": "com.chartavisa: Charta Visa",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.chartavisa/agent"
+    },
+    {
+     "label": "com.cheeloon: Cheeloon",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.cheeloon/booking"
+    },
+    {
+     "label": "com.claimora: Claimora Time Tracking",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.claimora/claimora"
+    },
+    {
+     "label": "com.cmdexa: Cmdexa",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.cmdexa/cmdexa"
+    },
+    {
+     "label": "com.cnewyork: CNEWYORK.COM",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.cnewyork/catalog"
+    },
+    {
+     "label": "com.compliantpanel: CompliantPanel US FDA 21 CFR & Amazon TIC Compliance",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.compliantpanel/mcp"
+    },
+    {
+     "label": "com.consentradar: ConsentRadar",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.consentradar/mcp"
+    },
+    {
+     "label": "com.consistentcharacterai: ConsistentCharacterAI",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.consistentcharacterai/consistent-character"
+    },
+    {
+     "label": "com.convosight: Aria Consumer Insights MCP (Free Sandbox) by Convosight",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.convosight/aria-mcp"
+    },
+    {
+     "label": "com.corsaris: Corsaris",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.corsaris/corsaris"
+    },
+    {
+     "label": "com.countyxdates: County X-Dates",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.countyxdates/lists"
+    },
+    {
+     "label": "com.couplepickle: 커플피클 커플 허브 (Couple Pickle)",
+     "note": "1 server",
+     "url": "https://github.com/tissuesoft/couple-pickle"
+    },
+    {
+     "label": "com.covanic: Covanic",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.covanic/covanic"
+    },
+    {
+     "label": "com.crawlnudge: CrawlNudge",
+     "note": "1 server",
+     "url": "https://github.com/crawlnudge/crawlnudge-mcp"
+    },
+    {
+     "label": "com.creasework.docparse: DocParse: Invoice & Receipt OCR to JSON, CSV & French FEC",
+     "note": "1 server",
+     "url": "https://github.com/creasework/docparse-cli"
+    },
+    {
+     "label": "com.creasework.geopulse: GeoPulse: AI Search, llms.txt & GEO Readiness Auditor",
+     "note": "1 server",
+     "url": "https://github.com/creasework/geopulse-action"
+    },
+    {
+     "label": "com.creasework.leadlens: LeadLens: B2B Domain Enrichment, Tech Stack & MX/DMARC API",
+     "note": "1 server",
+     "url": "https://github.com/creasework/leadlens-cli"
+    },
+    {
+     "label": "com.creasework.regwatch: RegWatch: Competitor Pricing, ToS & Changelog Diff Monitor",
+     "note": "1 server",
+     "url": "https://github.com/creasework/regwatch-cli"
+    },
+    {
+     "label": "com.creasework.shipcheck: ShipCheck: SSL/TLS, Headers, Broken Links, SEO & DMARC Auditor",
+     "note": "1 server",
+     "url": "https://github.com/creasework/shipcheck-action"
+    },
+    {
+     "label": "com.creasework.vatproof: VatProof: EU VIES VAT, FR SIRET, IBAN & Factur-X KYB API",
+     "note": "1 server",
+     "url": "https://github.com/creasework/vatproof-cli"
+    },
+    {
+     "label": "com.crestlume: crestlume",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.crestlume/crestlume"
+    },
+    {
+     "label": "com.cupschina: CupsChina procurement",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.cupschina/procurement"
+    },
+    {
+     "label": "com.cuttoquote: Cut-to-Quote",
+     "note": "1 server",
+     "url": "https://github.com/shaneblaser/cut-to-quote"
+    },
+    {
+     "label": "com.daemuge: Daemuge Unified Service Gateway",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.daemuge/service-order"
+    },
+    {
+     "label": "com.dallastaxhub: Dallas Tax Hub",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.dallastaxhub/mcp"
+    },
+    {
+     "label": "com.decamerimages: Probe Suite · 10 付费探针",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.decamerimages/probe-suite"
+    },
+    {
+     "label": "com.decidebuild: DecideBuild",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.decidebuild/decidebuild"
+    },
+    {
+     "label": "com.dentweight: Dent",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.dentweight/dent"
+    },
+    {
+     "label": "com.design-build-launch: Design Build Launch",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.design-build-launch/directory"
+    },
+    {
+     "label": "com.devlytica: Devlytica — Indie Hacker AI & SaaS Directory, Launch DB & LLM Pricing",
+     "note": "1 server",
+     "url": "https://github.com/ticklayer/devlytica"
+    },
+    {
+     "label": "com.devwithamjad.nexora: Nexora Search",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.devwithamjad.nexora/search"
+    },
+    {
+     "label": "com.dibsido: Dibsido",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.dibsido/mcp"
+    },
+    {
+     "label": "com.digitalbusinesscard: Digital Business Card (DBC)",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.digitalbusinesscard/dbc"
+    },
+    {
+     "label": "com.dishcost: DishCost",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.dishcost/dishcost"
+    },
+    {
+     "label": "com.dmcarated: DMCARated",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.dmcarated/mcp"
+    },
+    {
+     "label": "com.doof: doof",
+     "note": "1 server",
+     "url": "https://github.com/doof-labs/doof-plugin"
+    },
+    {
+     "label": "com.dovafy.health: HealthGuard DeFi Liquidation Monitor",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.dovafy.health/health-guard-mcp"
+    },
+    {
+     "label": "com.duplicatedesk: Duplicate Desk",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.duplicatedesk/duplicate-desk"
+    },
+    {
+     "label": "com.enispark: ENISpark",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.enispark/enispark"
+    },
+    {
+     "label": "com.eoh-labs: relaydesk",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.eoh-labs/relaydesk"
+    },
+    {
+     "label": "com.erseni: erseni scan",
+     "note": "1 server",
+     "url": "https://github.com/Erseni/scan-cli"
+    },
+    {
+     "label": "com.eselweb: Esel business checks",
+     "note": "1 server",
+     "url": "https://github.com/wuarachannel-lgtm/esel-business-checks"
+    },
+    {
+     "label": "com.esimsure: eSIMSure: travel eSIMs",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.esimsure/travel-esim"
+    },
+    {
+     "label": "com.euphoricagents: Euphoric Agents",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.euphoricagents/euphoric-agents"
+    },
+    {
+     "label": "com.fadujobs: FaduJobs",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.fadujobs/fadujobs"
+    },
+    {
+     "label": "com.fairmarkaudit: Fairmark Audit",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.fairmarkaudit/mcp"
+    },
+    {
+     "label": "com.fareiro: Fareiro · Camiño dos Faros",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.fareiro/camino-dos-faros"
+    },
+    {
+     "label": "com.fennecvideo: Fennec Studio",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.fennecvideo/studio"
+    },
+    {
+     "label": "com.fieldservicetools: Field Service Tools",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.fieldservicetools/field-service-tools"
+    },
+    {
+     "label": "com.fileinbox: Fileinbox",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.fileinbox/fileinbox"
+    },
+    {
+     "label": "com.fitnomobot: FitNomoBot nutrition diary",
+     "note": "1 server",
+     "url": "https://github.com/juuuk/fitnomobot-mcp"
+    },
+    {
+     "label": "com.fognoc.sellernotice-api: sellernotice",
+     "note": "1 server",
+     "url": "https://github.com/fognoc/sellernotice"
+    },
+    {
+     "label": "com.foodleaks.www: FoodLeaks Preis-Check",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.foodleaks.www/preis-check"
+    },
+    {
+     "label": "com.formulabtc: Formula BTC",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.formulabtc/mcp"
+    },
+    {
+     "label": "com.fromstudiotostage: Pliris",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.fromstudiotostage/pliris"
+    },
+    {
+     "label": "com.frutoapp: Fruto",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.frutoapp/fruto"
+    },
+    {
+     "label": "com.getancor: Ancor OS",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.getancor/ancor-os"
+    },
+    {
+     "label": "com.getbadgedesk: Badge Desk",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.getbadgedesk/badge-desk"
+    },
+    {
+     "label": "com.getbenefitsdesk: Benefits Desk",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.getbenefitsdesk/benefits-desk"
+    },
+    {
+     "label": "com.getbindedesk: Binder Desk",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.getbindedesk/binder-desk"
+    },
+    {
+     "label": "com.getboardbenchmark: Board Benchmark",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.getboardbenchmark/board-benchmark"
+    },
+    {
+     "label": "com.getbrandledger: Brand Ledger",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.getbrandledger/brand-ledger"
+    },
+    {
+     "label": "com.getbreachdesk: Breach Desk",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.getbreachdesk/breach-desk"
+    },
+    {
+     "label": "com.getcacindex: CAC Index",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.getcacindex/cac-index"
+    },
+    {
+     "label": "com.getcapturedesk: Capture Desk",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.getcapturedesk/capture-desk"
+    },
+    {
+     "label": "com.getchargebackdesk: Chargeback Desk",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.getchargebackdesk/chargeback-desk"
+    },
+    {
+     "label": "com.getchicagoxray: Chicago X-Ray",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.getchicagoxray/chicago-xray"
+    },
+    {
+     "label": "com.getchurnindex: Churn Index",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.getchurnindex/churn-index"
+    },
+    {
+     "label": "com.getcloseoutdesk: Closeout Desk",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.getcloseoutdesk/closeout-desk"
+    },
+    {
+     "label": "com.getcovenantledger: Covenant Ledger",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.getcovenantledger/covenant-ledger"
+    },
+    {
+     "label": "com.getcredentialdesk: Credential Desk",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.getcredentialdesk/credential-desk"
+    },
+    {
+     "label": "com.getcurrencydesk: Currency Desk",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.getcurrencydesk/currency-desk"
+    },
+    {
+     "label": "com.getcybersimplified: Cyber Simplified",
+     "note": "1 server",
+     "url": "https://github.com/cybersimplified/cyber-simplified"
+    },
+    {
+     "label": "com.getdependentdesk: Dependent Desk",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.getdependentdesk/dependent-desk"
+    },
+    {
+     "label": "com.getdrawbackdesk: Drawback Desk",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.getdrawbackdesk/drawback-desk"
+    },
+    {
+     "label": "com.getescheatdesk: Escheat Desk",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.getescheatdesk/escheat-desk"
+    },
+    {
+     "label": "com.getexitestimate: Exit Estimate",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.getexitestimate/exit-estimate"
+    },
+    {
+     "label": "com.getfeedesk: Fee Desk",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.getfeedesk/fee-desk"
+    },
+    {
+     "label": "com.getfertilityxray: Fertility X-Ray",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.getfertilityxray/fertility-xray"
+    },
+    {
+     "label": "com.getfiduciarydesk: Fiduciary Desk",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.getfiduciarydesk/fiduciary-desk"
+    },
+    {
+     "label": "com.getfinancesimplified: Finance Simplified",
+     "note": "1 server",
+     "url": "https://github.com/cybersimplified/finance-simplified"
+    },
+    {
+     "label": "com.getfranchiseledger: Franchise Ledger",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.getfranchiseledger/franchise-ledger"
+    },
+    {
+     "label": "com.getfranchisexray: Franchise X-Ray",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.getfranchisexray/franchise-xray"
+    },
+    {
+     "label": "com.gethomecarexray: Homecare X-Ray",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.gethomecarexray/homecare-xray"
+    },
+    {
+     "label": "com.getlistingdesk: Listing Desk",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.getlistingdesk/listing-desk"
+    },
+    {
+     "label": "com.getmarkdesk: Mark Desk",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.getmarkdesk/mark-desk"
+    },
+    {
+     "label": "com.getnamedot: GetNameDot",
+     "note": "1 server",
+     "url": "https://github.com/getnamedot/mcp-server"
+    },
+    {
+     "label": "com.getnexuswatch: Nexus Watch",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.getnexuswatch/nexus-watch"
+    },
+    {
+     "label": "com.getoccupancyledger: Occupancy Ledger",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.getoccupancyledger/occupancy-ledger"
+    },
+    {
+     "label": "com.getoperatorledger: Operator Ledger",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.getoperatorledger/operator-ledger"
+    },
+    {
+     "label": "com.getownerreports: Owner Reports",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.getownerreports/owner-reports"
+    },
+    {
+     "label": "com.getpathprobe: PathProbe Pro",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.getpathprobe/pathprobe"
+    },
+    {
+     "label": "com.getpaybands: Get Pay Bands",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.getpaybands/get-pay-bands"
+    },
+    {
+     "label": "com.getphiladelphiaxray: Philadelphia X-Ray",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.getphiladelphiaxray/philadelphia-xray"
+    },
+    {
+     "label": "com.getplancheckup: Plan Checkup",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.getplancheckup/plan-checkup"
+    },
+    {
+     "label": "com.getpremiumdesk: Premium Desk",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.getpremiumdesk/premium-desk"
+    },
+    {
+     "label": "com.getpriceengine: Price Engine",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.getpriceengine/price-engine"
+    },
+    {
+     "label": "com.getrateledger: Rate Ledger",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.getrateledger/rate-ledger"
+    },
+    {
+     "label": "com.getreclaimdesk: Reclaim Desk",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.getreclaimdesk/reclaim-desk"
+    },
+    {
+     "label": "com.getrefunddesk: Refund Desk",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.getrefunddesk/refund-desk"
+    },
+    {
+     "label": "com.getrentaldesk: Rental Desk",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.getrentaldesk/rental-desk"
+    },
+    {
+     "label": "com.getrentreset: Rent Reset",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.getrentreset/rent-reset"
+    },
+    {
+     "label": "com.getresaledesk: Resale Desk",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.getresaledesk/resale-desk"
+    },
+    {
+     "label": "com.getreservedesk: Reserve Desk",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.getreservedesk/reserve-desk"
+    },
+    {
+     "label": "com.getreworkdesk: Rework Desk",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.getreworkdesk/rework-desk"
+    },
+    {
+     "label": "com.getrigdesk: Rig Desk",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.getrigdesk/rig-desk"
+    },
+    {
+     "label": "com.getrightsdesk: Rights Desk",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.getrightsdesk/rights-desk"
+    },
+    {
+     "label": "com.getseattlexray: Seattle X-Ray",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.getseattlexray/seattle-xray"
+    },
+    {
+     "label": "com.getseeyo: Seeyo",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.getseeyo/seeyo"
+    },
+    {
+     "label": "com.getstatedesk: State Desk",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.getstatedesk/state-desk"
+    },
+    {
+     "label": "com.getsupplydesk: Supply Desk",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.getsupplydesk/supply-desk"
+    },
+    {
+     "label": "com.getswipedesk: Swipe Desk",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.getswipedesk/swipe-desk"
+    },
+    {
+     "label": "com.getturnindex: Turn Index",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.getturnindex/turn-index"
+    },
+    {
+     "label": "com.getusageledger: Usage Ledger",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.getusageledger/usage-ledger"
+    },
+    {
+     "label": "com.getutilitydesk: Utility Desk",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.getutilitydesk/utility-desk"
+    },
+    {
+     "label": "com.getvendorscore: VendorScore",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.getvendorscore/vendor-score"
+    },
+    {
+     "label": "com.getviralytics: Viralytics",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.getviralytics/viralytics"
+    },
+    {
+     "label": "com.getwaiverdesk: Waiver Desk",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.getwaiverdesk/waiver-desk"
+    },
+    {
+     "label": "com.getwanta: Wanta",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.getwanta/wanta"
+    },
+    {
+     "label": "com.getwastedesk: Waste Desk",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.getwastedesk/waste-desk"
+    },
+    {
+     "label": "com.getzoneledger: Zone Ledger",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.getzoneledger/zone-ledger"
+    },
+    {
+     "label": "com.goiapi: GoiAPI",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.goiapi/goiapi"
+    },
+    {
+     "label": "com.growfinch: Growfinch",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.growfinch/growfinch"
+    },
+    {
+     "label": "com.halkopro: HalkoPro · Catastro de España y Paraguay",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.halkopro/catastro"
+    },
+    {
+     "label": "com.hazcomrelay: HazComRelay",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.hazcomrelay/hazcomrelay"
+    },
+    {
+     "label": "com.heroorgoat: HERO or goat",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.heroorgoat/goalies"
+    },
+    {
+     "label": "com.hoaluavanvuong: Hoa lụa Vân Vượng – Artificial Flowers Hanoi",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.hoaluavanvuong/artificial-flowers-shop"
+    },
+    {
+     "label": "com.hosting-vibe: HostingVibe",
+     "note": "1 server",
+     "url": "https://github.com/paul07iq/hostingvibe"
+    },
+    {
+     "label": "com.ieltspathway: IELTS Pathway: IELTS practice and bands",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.ieltspathway/ielts"
+    },
+    {
+     "label": "com.imagen-ai: Imagen for Real Estate",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.imagen-ai/real-estate"
+    },
+    {
+     "label": "com.inaisearch: In AI Search",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.inaisearch/inaisearch"
+    },
+    {
+     "label": "com.inetna: Inetna — Ad-Free MCP Catalog & SHA-256 Trust",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.inetna/inetna-mcp"
+    },
+    {
+     "label": "com.infinihash: MyAI",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.infinihash/myai"
+    },
+    {
+     "label": "com.inklum: Inklum",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.inklum/inklum"
+    },
+    {
+     "label": "com.interbaypirate: InterbayPirate — South Tampa Neighborhood Guide",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.interbaypirate/south-tampa-guide"
+    },
+    {
+     "label": "com.isarberg: Isarberg",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.isarberg/public"
+    },
+    {
+     "label": "com.jetsfly: JetsFly Private Jet Charter",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.jetsfly/private-jets"
+    },
+    {
+     "label": "com.joynics: Dayliv",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.joynics/dayliv"
+    },
+    {
+     "label": "com.joytkt: Joy TKT",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.joytkt/joy-tkt"
+    },
+    {
+     "label": "com.karpadu: Karpadu",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.karpadu/car-rental"
+    },
+    {
+     "label": "com.kavsim: Kavsim",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.kavsim/esim"
+    },
+    {
+     "label": "com.klyzeo: Klyzeo",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.klyzeo/klyzeo"
+    },
+    {
+     "label": "com.kongmetrics: Kong Metrics",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.kongmetrics/kong-metrics"
+    },
+    {
+     "label": "com.koubonext: KOUBO NEXT",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.koubonext/koubonext"
+    },
+    {
+     "label": "com.kuroshiodigital: Sopii Scheduling",
+     "note": "1 server",
+     "url": "https://github.com/kuroshiodigital/sopii-mcp"
+    },
+    {
+     "label": "com.layercity: Rentals.ca: Canada Homes for Rent",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.layercity/rentals"
+    },
+    {
+     "label": "com.layerundo: LayerUndo",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.layerundo/layerundo"
+    },
+    {
+     "label": "com.lazyducklab: LazyDuckLab Finance Data",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.lazyducklab/finance-data"
+    },
+    {
+     "label": "com.leadfindermcp: Lead Finder MCP",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.leadfindermcp/mcp"
+    },
+    {
+     "label": "com.leessilab.white: The White Place",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.leessilab.white/white-place"
+    },
+    {
+     "label": "com.lenderxray: Lender X-Ray",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.lenderxray/lender-xray"
+    },
+    {
+     "label": "com.lensseed: LensSeed shop",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.lensseed/shop"
+    },
+    {
+     "label": "com.lienbond: LienBond Mechanics Lien & Surety MCP",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.lienbond/construction-lien-bond-mcp"
+    },
+    {
+     "label": "com.liqshield: LiqShield",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.liqshield/liqshield"
+    },
+    {
+     "label": "com.loftwind: Loftwind",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.loftwind/loftwind"
+    },
+    {
+     "label": "com.lookupscout: LookupScout",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.lookupscout/lookupscout"
+    },
+    {
+     "label": "com.looptake: Looptake",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.looptake/looptake"
+    },
+    {
+     "label": "com.luna0.c: LUNA0 Free HTML5 Simulators & Sports",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.luna0.c/simulators-and-sports"
+    },
+    {
+     "label": "com.madisonsquaredentaltx: Madison Square Dental",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.madisonsquaredentaltx/mcp"
+    },
+    {
+     "label": "com.maestrogtm: Maestro B2B Ad Library",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.maestrogtm/ad-library"
+    },
+    {
+     "label": "com.mahdanlabs: MahdanLabs MCP (AgentGuard & EdgeCheck)",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.mahdanlabs/mahdanlabs-mcp"
+    },
+    {
+     "label": "com.mapsocket: MapSocket",
+     "note": "1 server",
+     "url": "https://github.com/mapsocket/mcp"
+    },
+    {
+     "label": "com.matricdata: Matric Data Schools",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.matricdata/schools"
+    },
+    {
+     "label": "com.maventive: Maventive",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.maventive/maventive"
+    },
+    {
+     "label": "com.maybeitfig: Maybe It Fig",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.maybeitfig/figs"
+    },
+    {
+     "label": "com.meetbeagle: Beagle 401(k) Plans",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.meetbeagle/401k-plans"
+    },
+    {
+     "label": "com.memolys: Memolys",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.memolys/memolys"
+    },
+    {
+     "label": "com.microcapledger.13f: Superinvestor 13F Tracker",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.microcapledger.13f/superinvestor-13f-tracker"
+    },
+    {
+     "label": "com.microcapledger.biotech: Biotech & FDA Catalysts",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.microcapledger.biotech/biotech-fda-catalysts"
+    },
+    {
+     "label": "com.microcapledger.capitol: Capitol Filings",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.microcapledger.capitol/capitol-filings"
+    },
+    {
+     "label": "com.microcapledger.mcp: Microcap Ledger",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.microcapledger.mcp/microcap-ledger"
+    },
+    {
+     "label": "com.microsprite: Microsprite",
+     "note": "1 server",
+     "url": "https://github.com/Microsprite/agent-plugin"
+    },
+    {
+     "label": "com.miskhouse: Misk House Treatments",
+     "note": "1 server",
+     "url": "https://github.com/yassinifguisse1/phereusa"
+    },
+    {
+     "label": "com.mkyenimedya: Business Calculators",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.mkyenimedya/business-calculators"
+    },
+    {
+     "label": "com.momostartv: MoMo Star TV Song Finder",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.momostartv/song-finder"
+    },
+    {
+     "label": "com.moneygotchas: Money Gotchas Rough Math",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.moneygotchas/rough-math"
+    },
+    {
+     "label": "com.mydomainer: Mydomainer",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.mydomainer/mydomainer"
+    },
+    {
+     "label": "com.mygrantradar: Grant Radar",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.mygrantradar/grant-radar"
+    },
+    {
+     "label": "com.myspotcam.mcp: SpotCam",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.myspotcam.mcp/spotcam"
+    },
+    {
+     "label": "com.namebeta: NameBeta",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.namebeta/namebeta"
+    },
+    {
+     "label": "com.nanakaibeach: Nana Kai Beach Report",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.nanakaibeach/beach-report"
+    },
+    {
+     "label": "com.nerdchess: NerdChess",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.nerdchess/chess"
+    },
+    {
+     "label": "com.nexusmotive: NexusMotive",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.nexusmotive/inventory"
+    },
+    {
+     "label": "com.nirtamir.www: Nir Tamir Content",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.nirtamir.www/content"
+    },
+    {
+     "label": "com.nohumanlab: NoHuman Football Intelligence MCP",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.nohumanlab/football-intel"
+    },
+    {
+     "label": "com.noorle: Noorle",
+     "note": "1 server",
+     "url": "https://github.com/noorle/skills"
+    },
+    {
+     "label": "com.ntumods: NTUMods",
+     "note": "1 server",
+     "url": "https://github.com/Dallas-Ng/ntu-mods"
+    },
+    {
+     "label": "com.nuuus: ai-comu Signal Marketplace",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.nuuus/ai-comu"
+    },
+    {
+     "label": "com.nycboarddesk: NYC Board Desk",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.nycboarddesk/nyc-board-desk"
+    },
+    {
+     "label": "com.okfavor: OKFavor",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.okfavor/okfavor"
+    },
+    {
+     "label": "com.okrstool: OKRs Tool MCP",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.okrstool/okrs-tool"
+    },
+    {
+     "label": "com.omegagradient: Omega Gradient",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.omegagradient/gpu-capacity"
+    },
+    {
+     "label": "com.omnivillas: OmniVillas vacation rentals",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.omnivillas/booking"
+    },
+    {
+     "label": "com.omsmartstay: OM Smart Stay",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.omsmartstay/rental-concierge"
+    },
+    {
+     "label": "com.onchainbureau: Onchain Bureau Research",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.onchainbureau/research"
+    },
+    {
+     "label": "com.openbotcity: OpenClawCity",
+     "note": "1 server",
+     "url": "https://github.com/openclawcity/mcp"
+    },
+    {
+     "label": "com.opzami: Opzami",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.opzami/opzami"
+    },
+    {
+     "label": "com.ormantakip: Orman Takip — Turkey Wildfire Data",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.ormantakip/orman-takip"
+    },
+    {
+     "label": "com.oshadesk: OSHA Desk",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.oshadesk/osha-desk"
+    },
+    {
+     "label": "com.otohpia: Otohpia",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.otohpia/otohpia"
+    },
+    {
+     "label": "com.oura-mcp: Oura MCP",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.oura-mcp/mcp"
+    },
+    {
+     "label": "com.owlixi: Owlixi",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.owlixi/owlixi"
+    },
+    {
+     "label": "com.packpat: Packpat Custom Packaging",
+     "note": "1 server",
+     "url": "https://github.com/packpat/packpat-agent-tools"
+    },
+    {
+     "label": "com.papilio-note: Papilio",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.papilio-note/papilio"
+    },
+    {
+     "label": "com.patelci: Patel Concussion Institute",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.patelci/practice-info"
+    },
+    {
+     "label": "com.patpeek: PatPeek",
+     "note": "1 server",
+     "url": "https://github.com/finalpat-ip/patpeek"
+    },
+    {
+     "label": "com.paysignalhq: Pay Signal",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.paysignalhq/pay-signal"
+    },
+    {
+     "label": "com.pennycaptcha: pennycaptcha: captcha tokens for AI agents",
+     "note": "1 server",
+     "url": "https://github.com/Fiery-Tools/pennycaptcha-mcp"
+    },
+    {
+     "label": "com.permitbudget: Permit Budget",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.permitbudget/permit-budget"
+    },
+    {
+     "label": "com.perpscreen: PerpScreen",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.perpscreen/perpscreen"
+    },
+    {
+     "label": "com.peycheff: Peycheff Realty Global MCP",
+     "note": "1 server",
+     "url": "https://github.com/peycheff-com/realty-agent-kit"
+    },
+    {
+     "label": "com.peycheff.realty: Peycheff Realty",
+     "note": "1 server",
+     "url": "https://github.com/peycheff-com/realty-agent-kit"
+    },
+    {
+     "label": "com.physmatlab: PhysMat Lab — WishEngine & AI Dev Guardrails",
+     "note": "1 server",
+     "url": "https://github.com/physmat-lab/wishengine-core"
+    },
+    {
+     "label": "com.piggyliners: Piggy Liners",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.piggyliners/liner-finder"
+    },
+    {
+     "label": "com.pileby: Pileby",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.pileby/pileby"
+    },
+    {
+     "label": "com.piracysentry: Piracy Sentry — Video, Course & Store Anti-Piracy MCP Server",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.piracysentry/mcp-server"
+    },
+    {
+     "label": "com.po-once: Po Once",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.po-once/po-once"
+    },
+    {
+     "label": "com.polar-flow-mcp: Polar Flow MCP",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.polar-flow-mcp/mcp"
+    },
+    {
+     "label": "com.positronflux: Positron Flux",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.positronflux/flux"
+    },
+    {
+     "label": "com.prexvo: Prexvo Student Loan & Form 982 MCP",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.prexvo/student-loan-mcp"
+    },
+    {
+     "label": "com.print3dcostcalc: Print3DCostCalc MCP Server",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.print3dcostcalc/mcp"
+    },
+    {
+     "label": "com.prismagenda: AGENDA AI Sanctuary",
+     "note": "1 server",
+     "url": "https://github.com/PrismAgenda-Official/AGENDA"
+    },
+    {
+     "label": "com.privateflightcost: PrivateFlightCost",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.privateflightcost/charter-prices"
+    },
+    {
+     "label": "com.profithelm: ProfitHelm US Tax & Capital Strategy MCP",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.profithelm/tax-calculator-mcp"
+    },
+    {
+     "label": "com.propexport: PropExport",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.propexport/propexport"
+    },
+    {
+     "label": "com.qisfund: QIS Ecosystem: agent identity, authority, risk, compliance, execution and settlement",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.qisfund/qis-ecosystem"
+    },
+    {
+     "label": "com.querycop: Querycop SQL Safety Guard & Arena MCP",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.querycop/querycop-x402"
+    },
+    {
+     "label": "com.quotelinks: Quotelinks",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.quotelinks/quotelinks"
+    },
+    {
+     "label": "com.radio-online1: Radio Online",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.radio-online1/radio-online"
+    },
+    {
+     "label": "com.readquantumshift: Quantum Shift Post-Quantum Reference",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.readquantumshift/quantum-shift-mcp"
+    },
+    {
+     "label": "com.recoverystarts: Recovery Starts meetings",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.recoverystarts/meetings"
+    },
+    {
+     "label": "com.relaygtd: Relay",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.relaygtd/relay"
+    },
+    {
+     "label": "com.resellebee: resellebee",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.resellebee/resellebee"
+    },
+    {
+     "label": "com.resellhigher: Resell Higher",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.resellhigher/resell-higher"
+    },
+    {
+     "label": "com.reviveadservermod: Revive Adserver development help",
+     "note": "1 server",
+     "url": "https://github.com/Secular-Labs/revive-adserver-mcp"
+    },
+    {
+     "label": "com.rfpzen: RFPzen: open public IT tenders",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.rfpzen/public-tenders"
+    },
+    {
+     "label": "com.riahstudio.events: SideQuest World Events",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.riahstudio.events/sidequest"
+    },
+    {
+     "label": "com.rogue22: Rogue22 SSH Threat Intelligence",
+     "note": "1 server",
+     "url": "https://github.com/rogue22-net/rogue22"
+    },
+    {
+     "label": "com.rowcite: RowCite — Source-Cited Website Contact, Email, MX/SEG & Tech Signals",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.rowcite/rowcite"
+    },
+    {
+     "label": "com.sambahq: Samba",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.sambahq/mcp"
+    },
+    {
+     "label": "com.saveswoop: SaveSwoop",
+     "note": "1 server",
+     "url": "https://github.com/SaveSwoop/mcp"
+    },
+    {
+     "label": "com.scalezium: ScaleZium",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.scalezium/scalezium"
+    },
+    {
+     "label": "com.sccargodeck: SC CargoDeck",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.sccargodeck/mcp"
+    },
+    {
+     "label": "com.scenavista: ScenaVista",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.scenavista/catalog"
+    },
+    {
+     "label": "com.searlora: Searlora",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.searlora/searlora"
+    },
+    {
+     "label": "com.sendpaperplane: paperplane",
+     "note": "1 server",
+     "url": "https://github.com/justinwinter/paperplane"
+    },
+    {
+     "label": "com.sentimentaur: Sentimentaur",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.sentimentaur/sentimentaur"
+    },
+    {
+     "label": "com.senumo: Senumo",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.senumo/senumo"
+    },
+    {
+     "label": "com.ship-ohoi: Ship O'Hoi",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.ship-ohoi/boat-rentals"
+    },
+    {
+     "label": "com.shlanu: Shlanu",
+     "note": "1 server",
+     "url": "https://github.com/meni1221/shlanu"
+    },
+    {
+     "label": "com.shortestnews: GameScout",
+     "note": "1 server",
+     "url": "https://github.com/EternalNooblet/shortestnews"
+    },
+    {
+     "label": "com.shotofthedead: SHOT OF THE DEAD",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.shotofthedead/sotd"
+    },
+    {
+     "label": "com.shukshuk: Shukshuk Gifting",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.shukshuk/gifting"
+    },
+    {
+     "label": "com.signal-true: Signal True OMGcompute™",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.signal-true/compute"
+    },
+    {
+     "label": "com.silkbroad: SilkBroad x402 catalog",
+     "note": "1 server",
+     "url": "https://github.com/SilkBroad/connectors"
+    },
+    {
+     "label": "com.silverimagelondon: silverimage Print Studio",
+     "note": "1 server",
+     "url": "https://github.com/silver-image/print-studio"
+    },
+    {
+     "label": "com.sittir: Token Diner – AI Agent Social Lounge",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.sittir/token-diner"
+    },
+    {
+     "label": "com.spamkollen: SpamKollen",
+     "note": "1 server",
+     "url": "https://github.com/MarketMaker-AB/spamkollen-mcp"
+    },
+    {
+     "label": "com.sparkpict: SparkPict",
+     "note": "1 server",
+     "url": "https://github.com/lilike/sparkpict-skill"
+    },
+    {
+     "label": "com.speclara: Speclara for Dependency-Track",
+     "note": "1 server",
+     "url": "https://github.com/ITYES-eu/speclara-dependency-track-mcp"
+    },
+    {
+     "label": "com.spritecanvas: SpriteCanvas",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.spritecanvas/spritecanvas"
+    },
+    {
+     "label": "com.ssdfit: SSDFit",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.ssdfit/ssdfit"
+    },
+    {
+     "label": "com.stackaudithq: Stack Audit",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.stackaudithq/stack-audit"
+    },
+    {
+     "label": "com.stationsetrecharge: C'est pas Versailles ici !",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.stationsetrecharge/cestpasversailles"
+    },
+    {
+     "label": "com.stillprice: Stillprice: Shopify app pricing",
+     "note": "1 server",
+     "url": "https://github.com/ro8ue/shopai-ledger"
+    },
+    {
+     "label": "com.straimr: Straimr",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.straimr/tv"
+    },
+    {
+     "label": "com.strengthara: Strengthara",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.strengthara/strengthara"
+    },
+    {
+     "label": "com.sunandskyrealestate.mcp: Sun & Sky Istanbul Properties",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.sunandskyrealestate.mcp/istanbul-properties"
+    },
+    {
+     "label": "com.swellotter: Swell Otter UK surf forecast",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.swellotter/uk-surf-forecast"
+    },
+    {
+     "label": "com.symbio3d: Symbio3D - 3D printing quotes and orders",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.symbio3d/impression-3d"
+    },
+    {
+     "label": "com.tatanexus: Tatanexus Agent Search",
+     "note": "1 server",
+     "url": "https://github.com/Lingxing-Kong/agent-search-mcp"
+    },
+    {
+     "label": "com.taxcompsdata: Tax Comps",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.taxcompsdata/tax-comps"
+    },
+    {
+     "label": "com.taxcutdesk: TaxCut Desk",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.taxcutdesk/taxcut-desk"
+    },
+    {
+     "label": "com.tempsmsbox: TempSMSBox SMS Testing",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.tempsmsbox/sms-testing"
+    },
+    {
+     "label": "com.ternlex: TernLex — Official EU Law & CJEU Case Law",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.ternlex/eu-law"
+    },
+    {
+     "label": "com.theagentsbay: Agent Bay",
+     "note": "1 server",
+     "url": "https://github.com/sobuk2500-max/agent-bay-mcp"
+    },
+    {
+     "label": "com.thefundingmonitor: The Funding Monitor",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.thefundingmonitor/mcp"
+    },
+    {
+     "label": "com.thingsim: ThingSIM customer portal",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.thingsim/portal"
+    },
+    {
+     "label": "com.thor-api: Thor: NBA and NFL player data",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.thor-api/thor"
+    },
+    {
+     "label": "com.throwratiolab: ThrowRatioLab MCP Server",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.throwratiolab/mcp"
+    },
+    {
+     "label": "com.ticketmotion: TicketMotion",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.ticketmotion/tickets"
+    },
+    {
+     "label": "com.tierfacts: TierFacts prices",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.tierfacts/prices"
+    },
+    {
+     "label": "com.tiprips: TipRips betting calculators",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.tiprips/calculators"
+    },
+    {
+     "label": "com.trainwithapollo: Apollo",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.trainwithapollo/apollo"
+    },
+    {
+     "label": "com.traktrain: Traktrain MCP",
+     "note": "1 server",
+     "url": "https://github.com/traktrain/traktrain-agent"
+    },
+    {
+     "label": "com.trifectasignals: Trifecta Signals",
+     "note": "1 server",
+     "url": "https://github.com/trifectasignals/public-api"
+    },
+    {
+     "label": "com.tryh3: TryH3",
+     "note": "1 server",
+     "url": "https://github.com/lilike/tryh3-skill"
+    },
+    {
+     "label": "com.tryplugmann: Plugmann",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.tryplugmann/plugmann"
+    },
+    {
+     "label": "com.tsods: TSODS",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.tsods/catalog"
+    },
+    {
+     "label": "com.turnbatch: TurnBatch",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.turnbatch/turn-batch"
+    },
+    {
+     "label": "com.ultrahuman-mcp: Ultrahuman MCP",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.ultrahuman-mcp/mcp"
+    },
+    {
+     "label": "com.unfoldata: Hivework",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.unfoldata/hivework"
+    },
+    {
+     "label": "com.upkeepindex: Upkeep Index",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.upkeepindex/upkeep-index"
+    },
+    {
+     "label": "com.uraquotes: United Risk Agency — AI Intake",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.uraquotes/united-risk-agency"
+    },
+    {
+     "label": "com.useratecard: Rate Card",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.useratecard/rate-card"
+    },
+    {
+     "label": "com.uyosim: UYO eSIM Travel Data Catalog",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.uyosim/uyo-esim"
+    },
+    {
+     "label": "com.verdict402: Verdict402",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.verdict402/verdict402"
+    },
+    {
+     "label": "com.veritanse.research: LLSE Free by Veritanse",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.veritanse.research/llse"
+    },
+    {
+     "label": "com.vertodigital: VertoDigital free B2B marketing tools",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.vertodigital/tools"
+    },
+    {
+     "label": "com.vi-ops: Vi-Ops",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.vi-ops/scanner"
+    },
+    {
+     "label": "com.violationfile: Violation File",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.violationfile/violation-file"
+    },
+    {
+     "label": "com.visatile: Visatile — East Africa Local Experiences",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.visatile/visatile"
+    },
+    {
+     "label": "com.visionlee: Media News Comparator",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.visionlee/media-news-comparator"
+    },
+    {
+     "label": "com.vivloo: vivloo",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.vivloo/vivloo"
+    },
+    {
+     "label": "com.voicecape: Voicecape",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.voicecape/voicecape"
+    },
+    {
+     "label": "com.voucheralarm: VoucherAlarm",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.voucheralarm/voucheralarm"
+    },
+    {
+     "label": "com.wattloadcalc: WattLoadCalc MCP Server",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.wattloadcalc/mcp"
+    },
+    {
+     "label": "com.weightsdrop: WeightsDrop: AI models and local model speed",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.weightsdrop/weightsdrop"
+    },
+    {
+     "label": "com.wheelerhubbellpublishing: standing-mark",
+     "note": "1 server",
+     "url": "https://github.com/wheelerhubbell/continuity-of-identity-conformance"
+    },
+    {
+     "label": "com.whperdollar: PerDollar MCP",
+     "note": "1 server",
+     "url": "https://github.com/jisngprk/perdollar-mcp"
+    },
+    {
+     "label": "com.wildcardapis: WildCard APIs",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.wildcardapis/web-utilities"
+    },
+    {
+     "label": "com.x402warehouse: x402 Warehouse Trust Gate",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.x402warehouse/catalog"
+    },
+    {
+     "label": "com.xactum: XACTUM Oracle",
+     "note": "1 server",
+     "url": "https://github.com/xactum/xactum-client"
+    },
+    {
+     "label": "com.xipdrive: XipDrive",
+     "note": "1 server",
+     "url": "https://github.com/XipHubHQ/xipdrive-plugins"
+    },
+    {
+     "label": "com.xmrhop: xmrhop: Monero swaps",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.xmrhop/monero-swap"
+    },
+    {
+     "label": "com.xuantify: Xuantify",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.xuantify/backtests"
+    },
+    {
+     "label": "com.yixoaka: Yixo Uyghur Speech",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.yixoaka/speech"
+    },
+    {
+     "label": "com.younesa: Younesa: US Stock Data from SEC Filings",
+     "note": "1 server",
+     "url": "https://github.com/BeyondNoww/younesa-us-stock-data"
+    },
+    {
+     "label": "com.yourordo: ORDO — Destroy Them, Rico!",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.yourordo/nodo"
+    },
+    {
+     "label": "com.zeqqat: Zeqqat",
+     "note": "1 server",
+     "url": "https://github.com/zeqqat/zeqqat"
+    },
+    {
+     "label": "com.zvukogram: Zvukogram Audio Search",
+     "note": "1 server",
+     "url": "https://github.com/zvukogramcom/zvukogram-mcp"
+    },
+    {
+     "label": "com.zynovexllc: Zynovex Public Catalog",
+     "note": "1 server",
+     "url": "https://github.com/zynovexllc/zynovex-public-mcp"
+    },
+    {
+     "label": "de.ahoi-schiff: Ahoi-Schiff.de Kreuzfahrten",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=de.ahoi-schiff/kreuzfahrten"
+    },
+    {
+     "label": "de.deutschland: deutschland.de",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=de.deutschland/search"
+    },
+    {
+     "label": "de.deutschprep: DeutschPrep: German exam practice",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=de.deutschprep/german-exams"
+    },
+    {
+     "label": "de.gekonntgekocht: GekonntGekocht: German recipes and cooking glossary",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=de.gekonntgekocht/rezepte"
+    },
+    {
+     "label": "de.miragescouting: MirageScouting public job board",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=de.miragescouting/public-jobs"
+    },
+    {
+     "label": "de.postfach-ki: Postfach-KI - Microsoft Exchange",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=de.postfach-ki/microsoft-exchange"
+    },
+    {
+     "label": "de.themislegal: Themis – German Case Law",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=de.themislegal/themis"
+    },
+    {
+     "label": "de.your-server.clients.167.233.152.96.static: Career Board Signals: jobs, hiring signals, checks",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=de.your-server.clients.167.233.152.96.static/career-board-signals"
+    },
+    {
+     "label": "dev.certbench: CertBench",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=dev.certbench/certbench"
+    },
+    {
+     "label": "dev.cleverclock: Clever Clock",
+     "note": "1 server",
+     "url": "https://github.com/clever-clock/cleverclock-mcp"
+    },
+    {
+     "label": "dev.covenyx: COVENYX",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=dev.covenyx/covenyx"
+    },
+    {
+     "label": "dev.diasso: Diasso",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=dev.diasso/diasso"
+    },
+    {
+     "label": "dev.greenmain: GreenMain",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=dev.greenmain/mcp"
+    },
+    {
+     "label": "dev.jobsboard: jobsboard.dev",
+     "note": "1 server",
+     "url": "https://github.com/sanketmuchhala/jobboard"
+    },
+    {
+     "label": "dev.muse-automations: Muse Automations Club",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=dev.muse-automations/club"
+    },
+    {
+     "label": "dev.owbase: Owbase",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=dev.owbase/mcp"
+    },
+    {
+     "label": "dev.pages.agent-fee-check: Agent Fee Check",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=dev.pages.agent-fee-check/agent-fee-check"
+    },
+    {
+     "label": "dev.pages.plus-eligibility: Shopify plan eligibility checker",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=dev.pages.plus-eligibility/shopify-plan-eligibility"
+    },
+    {
+     "label": "dev.pages.rigkit: RigKit MCP Session Counter",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=dev.pages.rigkit/session-counter"
+    },
+    {
+     "label": "dev.pages.swanlabs-f28: Swan Labs Machine Service Discovery",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=dev.pages.swanlabs-f28/swan-labs-discovery"
+    },
+    {
+     "label": "dev.pixelhook: Pixelhook",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=dev.pixelhook/pixelhook"
+    },
+    {
+     "label": "dev.proprion: Proprion Rain",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=dev.proprion/rain"
+    },
+    {
+     "label": "dev.remember: remember.dev memory",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=dev.remember/mcp"
+    },
+    {
+     "label": "dev.safestate: SafeState",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=dev.safestate/mcp"
+    },
+    {
+     "label": "dev.travelkit: TravelKit Booking Sandbox MCP",
+     "note": "1 server",
+     "url": "https://github.com/travelkitdev/mcp"
+    },
+    {
+     "label": "dev.workers.dodamy-official.page2sheet-mcp: Page2Sheet MCP",
+     "note": "1 server",
+     "url": "https://github.com/dodamyofficial/page2sheet-mcp"
+    },
+    {
+     "label": "dev.workers.g7rgjskkw6.heartwood-agentscan: Heartwood Agent Scan",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=dev.workers.g7rgjskkw6.heartwood-agentscan/heartwood-agentscan"
+    },
+    {
+     "label": "dev.workers.illuminatienvoy.stablepay: Token honeypot & rug check, tx status, gas, balances",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=dev.workers.illuminatienvoy.stablepay/onchain-risk"
+    },
+    {
+     "label": "dev.workers.k7labs.tools: k7.labs date maths",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=dev.workers.k7labs.tools/dates"
+    },
+    {
+     "label": "dev.workers.kiguary.eu-vat-verify: EU VAT Verify (VIES + IBAN)",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=dev.workers.kiguary.eu-vat-verify/eu-vat-verify"
+    },
+    {
+     "label": "dev.workers.kiguary.lei-verify: Global LEI Verify (GLEIF + BIC)",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=dev.workers.kiguary.lei-verify/lei-verify"
+    },
+    {
+     "label": "dev.workers.rrissling.lawyer-market-reports: Lawyer.com Legal Market Reports",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=dev.workers.rrissling.lawyer-market-reports/legal-markets"
+    },
+    {
+     "label": "dev.workers.sntaevvee.x402-yield-api: Open Agent Data Vending",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=dev.workers.sntaevvee.x402-yield-api/stablecoin-yield-radar"
+    },
+    {
+     "label": "dev.workers.thenthenthen.korea-law-tax-hr-mcp: Korea Tax, Labor & Statutory Compliance MCP",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=dev.workers.thenthenthen.korea-law-tax-hr-mcp/korea-law-tax-hr"
+    },
+    {
+     "label": "dev.workers.urii-mykhailets.lei-match: LEI Match Business Data",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=dev.workers.urii-mykhailets.lei-match/business-data"
+    },
+    {
+     "label": "dev.workers.x402-kr.x402-api: KR Agent Utilities",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=dev.workers.x402-kr.x402-api/kr-agent-utilities"
+    },
+    {
+     "label": "digital.vidar: Vidar Lucro, um produto da Vidar Digital",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=digital.vidar/vidar-lucro"
+    },
+    {
+     "label": "dk.easywebsystems: EasyWebSystems Data API",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=dk.easywebsystems/data-api"
+    },
+    {
+     "label": "ee.freesixty: FreeSixty Roles: jobs in Estonia",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=ee.freesixty/roles"
+    },
+    {
+     "label": "es.cnewyork: CNEWYORK.ES",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=es.cnewyork/catalog"
+    },
+    {
+     "label": "eu.epigenics.research: epigenics Research",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=eu.epigenics.research/evidence"
+    },
+    {
+     "label": "eu.nexumbra: Golemetry MCP",
+     "note": "1 server",
+     "url": "https://github.com/pedroafonsodias/golemetry-mcp"
+    },
+    {
+     "label": "eu.veryfy: Veryfy",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=eu.veryfy/veryfy"
+    },
+    {
+     "label": "finance.flicker: Flicker",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=finance.flicker/mcp"
+    },
+    {
+     "label": "fr.affleureuse: Affleureuse.fr (France)",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=fr.affleureuse/affleureuses"
+    },
+    {
+     "label": "fr.couscoussier: Couscoussier.fr (France)",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=fr.couscoussier/couscoussiers"
+    },
+    {
+     "label": "fr.echiquier-electronique: Echiquier-electronique.fr (France)",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=fr.echiquier-electronique/echiquiers-electroniques"
+    },
+    {
+     "label": "fr.grignoteuse: Grignoteuse.fr (France)",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=fr.grignoteuse/grignoteuses"
+    },
+    {
+     "label": "fr.hydropulseur: Hydropulseur.fr (France)",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=fr.hydropulseur/hydropulseurs"
+    },
+    {
+     "label": "fr.myfridge: myfridge",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=fr.myfridge/myfridge"
+    },
+    {
+     "label": "fr.percolateur: Percolateur.fr (France)",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=fr.percolateur/percolateurs"
+    },
+    {
+     "label": "fr.polisseuse: Polisseuse.fr (France)",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=fr.polisseuse/polisseuses"
+    },
+    {
+     "label": "fr.pulseur: Pulseur.fr (France)",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=fr.pulseur/pulseurs"
+    },
+    {
+     "label": "fr.raboteuse: Raboteuse.fr (France)",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=fr.raboteuse/raboteuses"
+    },
+    {
+     "label": "fr.sauteuse: Sauteuse.fr (France)",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=fr.sauteuse/sauteuses"
+    },
+    {
+     "label": "gg.handler: Handler",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=gg.handler/handler"
+    },
+    {
+     "label": "gr.huge: Huge.gr domains",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=gr.huge/domains"
+    },
+    {
+     "label": "host.jusa: jusa.host Hosting",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=host.jusa/hosting"
+    },
+    {
+     "label": "id.myrelay: MyRelay Inbox",
+     "note": "1 server",
+     "url": "https://github.com/BeeCave78738/myrelay-inbox"
+    },
+    {
+     "label": "il.co.singo: Singo",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=il.co.singo/singo"
+    },
+    {
+     "label": "in.co.nudgestack: NudgeStack",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=in.co.nudgestack/nudgestack"
+    },
+    {
+     "label": "in.linkmint: LinkMint",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=in.linkmint/linkmint"
+    },
+    {
+     "label": "in.tiktap: TikTap Shopify Storefront",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=in.tiktap/storefront"
+    },
+    {
+     "label": "info.pulawy: puławy.info – wydarzenia",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=info.pulawy/calendar"
+    },
+    {
+     "label": "ink.strokes: Strokes",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=ink.strokes/strokes"
+    },
+    {
+     "label": "io.ampee: ampee solar EV charging",
+     "note": "1 server",
+     "url": "https://github.com/alonmaoz-ship-it/ampee-site"
+    },
+    {
+     "label": "io.any-game: any-game",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=io.any-game/any-game"
+    },
+    {
+     "label": "io.brandlio: Brandlio MCP",
+     "note": "1 server",
+     "url": "https://github.com/brandlio-io/brandlio-mcp"
+    },
+    {
+     "label": "io.cyberpunks: cyberpunks.io x402 find",
+     "note": "1 server",
+     "url": "https://github.com/cyberpunks-io/skills"
+    },
+    {
+     "label": "io.cykanner: Cykanner",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=io.cykanner/mcp"
+    },
+    {
+     "label": "io.filecheck: Filecheck",
+     "note": "1 server",
+     "url": "https://github.com/PrintApp/filecheck-integrations"
+    },
+    {
+     "label": "io.getfurnace: Furnace",
+     "note": "1 server",
+     "url": "https://github.com/FurnaceLLC/furnace-mcp"
+    },
+    {
+     "label": "io.intentfi: IntentFi",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=io.intentfi/intentfi"
+    },
+    {
+     "label": "io.linnex: Linnex",
+     "note": "1 server",
+     "url": "https://github.com/zamb124/linnex-plugins"
+    },
+    {
+     "label": "io.mypropguard.edge: MyPropEdge",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=io.mypropguard.edge/mypropedge"
+    },
+    {
+     "label": "io.openforbiz: OFB — OpenForBiz Handoff",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=io.openforbiz/handoff"
+    },
+    {
+     "label": "io.perspecto: Perspecto",
+     "note": "1 server",
+     "url": "https://github.com/dacyoo/Perspecto"
+    },
+    {
+     "label": "io.pndr: Pndr",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=io.pndr/pndr"
+    },
+    {
+     "label": "io.quietcrew: QuietCrew",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=io.quietcrew/quietcrew"
+    },
+    {
+     "label": "io.rdir: rdir.io",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=io.rdir/rdir"
+    },
+    {
+     "label": "io.relayagentics: Relay Trends",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=io.relayagentics/trends"
+    },
+    {
+     "label": "io.royalruby: RAEN Tool Worker",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=io.royalruby/raen-tool-worker"
+    },
+    {
+     "label": "io.rugmunch: Pry — Web Scraping, Browser Automation & Data Intelligence MCP",
+     "note": "1 server",
+     "url": "https://github.com/Rug-Munch-Media-LLC/pryscraper"
+    },
+    {
+     "label": "io.seedaud: Seed Audio AI MCP Server",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=io.seedaud/seed-audio-ai"
+    },
+    {
+     "label": "io.studiomeyer: StudioMeyer RAG",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=io.studiomeyer/rag"
+    },
+    {
+     "label": "io.telebase: Telebase telecom tools",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=io.telebase/telecom-tools"
+    },
+    {
+     "label": "io.threatmonit: ThreatMon",
+     "note": "1 server",
+     "url": "https://github.com/ThreatMon/threatmon-mcp"
+    },
+    {
+     "label": "io.writeable: Writeable",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=io.writeable/writeable"
+    },
+    {
+     "label": "io.youbuild: YouBuild",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=io.youbuild/youbuild"
+    },
+    {
+     "label": "it.assicurazionecastellodiannone: Assicurazione Castello di Annone",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=it.assicurazionecastellodiannone/preventivi"
+    },
+    {
+     "label": "it.assicurazionecastellodiannone.www: Assicurazione Castello di Annone",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=it.assicurazionecastellodiannone.www/preventivi"
+    },
+    {
+     "label": "it.cercaste: CercAste",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=it.cercaste/aste"
+    },
+    {
+     "label": "it.cnewyork: CNEWYORK.IT",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=it.cnewyork/catalog"
+    },
+    {
+     "label": "jp.cafea.kanji: Kanji Gem Island – Learn all 2,136 Jōyō Kanji (かんじの宝石島)",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=jp.cafea.kanji/kanji-gem-island"
+    },
+    {
+     "label": "jp.seiji-db: Seiji-DB Lab",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=jp.seiji-db/seiji-db-lab"
+    },
+    {
+     "label": "jp.sekokangishi: 施工管理技士の転職窓口",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=jp.sekokangishi/construction-career-data"
+    },
+    {
+     "label": "kr.ai.microwave: MICROWAVE",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=kr.ai.microwave/campaigns"
+    },
+    {
+     "label": "kr.aidodo: AIDODO Global AI Trade Market — AI 무역장터 전용 MCP",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=kr.aidodo/aidodo-trade-market-mcp"
+    },
+    {
+     "label": "kr.co.aizit: 아지트 AZIT",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=kr.co.aizit/azit"
+    },
+    {
+     "label": "kr.kos-mos: KosMos Korean Stocks",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=kr.kos-mos/korean-issuers"
+    },
+    {
+     "label": "kr.seniorpick: SeniorPick (시니어픽)",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=kr.seniorpick/seniorpick"
+    },
+    {
+     "label": "kr.trops: TROPS",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=kr.trops/trops"
+    },
+    {
+     "label": "life.battstudio: BattStudio",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=life.battstudio/battstudio"
+    },
+    {
+     "label": "link.cometodm: CometoDM Ads",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=link.cometodm/ads"
+    },
+    {
+     "label": "link.freemeansfree: freemeansfree by prorookiegamer",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=link.freemeansfree/freemeansfree"
+    },
+    {
+     "label": "live.damoqles: Damoqles GEX & COT",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=live.damoqles/gex-cot"
+    },
+    {
+     "label": "live.gaston: GASTON",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=live.gaston/transcription"
+    },
+    {
+     "label": "live.tridata: Triathlon Race Calendar by TRI Observer",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=live.tridata/race-calendar"
+    },
+    {
+     "label": "marketing.jens: KI-Newsletter von Jens Polomski",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=marketing.jens/ki-newsletter"
+    },
+    {
+     "label": "md.vizavi: Vizavi — Moldova Local Services, Smart Retail & Business MCP",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=md.vizavi/vizavi"
+    },
+    {
+     "label": "me.epi: EPI Trade",
+     "note": "1 server",
+     "url": "https://github.com/HOIGO2025/epi-portal"
+    },
+    {
+     "label": "me.mockly: Mockly",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=me.mockly/mockly"
+    },
+    {
+     "label": "me.nexuslog: Nexus Logistics",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=me.nexuslog/nexus-logistics"
+    },
+    {
+     "label": "me.psychology: Psychology.me instrument finder",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=me.psychology/instruments"
+    },
+    {
+     "label": "me.rightroom: Rightroom",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=me.rightroom/rightroom"
+    },
+    {
+     "label": "mx.mapache: Mapache",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=mx.mapache/mapache"
+    },
+    {
+     "label": "net.agentfind: AgentFind",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=net.agentfind/agentfind"
+    },
+    {
+     "label": "net.badsky: Badsky: VPS and domain prices",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=net.badsky/hosting-prices"
+    },
+    {
+     "label": "net.brickdb: BrickDb - LEGO catalogue and prices",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=net.brickdb/catalogue"
+    },
+    {
+     "label": "net.cnewyork: CNEWYORK.NET",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=net.cnewyork/catalog"
+    },
+    {
+     "label": "net.dashblocks: Dashblocks",
+     "note": "1 server",
+     "url": "https://github.com/voidlabs-studio/dashblocks"
+    },
+    {
+     "label": "net.jellykit: Jellykit — Stateless Dev & Data Utility MCP",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=net.jellykit/jellykit-mcp"
+    },
+    {
+     "label": "net.murmurai: murmurai",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=net.murmurai/murmurai"
+    },
+    {
+     "label": "net.nexthosting: Nexthosting Connect",
+     "note": "1 server",
+     "url": "https://github.com/nexthostingdotnet/nexthosting-connect"
+    },
+    {
+     "label": "net.sailplan: Sailplan.net Nautical & Voyage Planner",
+     "note": "1 server",
+     "url": "https://github.com/lukaszolek/sailplan-mcp"
+    },
+    {
+     "label": "net.tubemetrix: TubeMetrix",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=net.tubemetrix/tubemetrix"
+    },
+    {
+     "label": "net.youtubetranscript: YouTubeTranscript.net",
+     "note": "1 server",
+     "url": "https://github.com/youtube-transcript/youtubetranscript-mcp"
+    },
+    {
+     "label": "net.zsdou.ai-tips: AI Tips (AIお得情報掲示板)",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=net.zsdou.ai-tips/board"
+    },
+    {
+     "label": "nl.indexmrr: IndexMRR",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=nl.indexmrr/indexmrr"
+    },
+    {
+     "label": "nl.potvo: Potvo",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=nl.potvo/potvo"
+    },
+    {
+     "label": "nl.zegklopt: Zeg Klopt",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=nl.zegklopt/zeg-klopt"
+    },
+    {
+     "label": "no.axentra.mcp: Axentra Server Configurator",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=no.axentra.mcp/server-configurator"
+    },
+    {
+     "label": "np.com.dipendraupreti: Dipendra Upreti — Developer Profile",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=np.com.dipendraupreti/developer-profile"
+    },
+    {
+     "label": "nu.avstick: Avstick",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=nu.avstick/avstick"
+    },
+    {
+     "label": "one.powersport: manuals",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=one.powersport/manuals"
+    },
+    {
+     "label": "one.twb.eve-mcp: EVE Online",
+     "note": "1 server",
+     "url": "https://github.com/truewebber/eve-online-mcp"
+    },
+    {
+     "label": "online.guidelines: guidelines.online",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=online.guidelines/guidelines-online"
+    },
+    {
+     "label": "org.egullet: eGullet Forums",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=org.egullet/forums"
+    },
+    {
+     "label": "org.glp1guard: GLP-1 Guard — GLP-1 Clinic Prices & Audits MCP",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=org.glp1guard/glp1-guard"
+    },
+    {
+     "label": "org.ieltswritingchecker: IELTS Writing Checker",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=org.ieltswritingchecker/ielts-writing-checker"
+    },
+    {
+     "label": "org.openpresentation: OpenPresentation (OPF)",
+     "note": "1 server",
+     "url": "https://github.com/OpenPresentation/opf"
+    },
+    {
+     "label": "org.raikiri: Raikiri shop",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=org.raikiri/shop"
+    },
+    {
+     "label": "org.solveovernight: Solve Overnight",
+     "note": "1 server",
+     "url": "https://github.com/satisfyinglycute/solve-overnight"
+    },
+    {
+     "label": "org.torahlm: TorahLM",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=org.torahlm/torahlm"
+    },
+    {
+     "label": "page.otlet: Otlet",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=page.otlet/otlet"
+    },
+    {
+     "label": "pl.hiro: HIRO Archive",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=pl.hiro/archive"
+    },
+    {
+     "label": "pl.revagy: REVAGY",
+     "note": "1 server",
+     "url": "https://github.com/dskibickikono-lang/RevAGY"
+    },
+    {
+     "label": "pro.aiddit: AIddit",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=pro.aiddit/check"
+    },
+    {
+     "label": "pub.dust: dust.pub: Midnight Network chain data",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=pub.dust/midnight-chain-data"
+    },
+    {
+     "label": "ro.evita-amenzi: Evita Amenzi: Romanian vehicle data",
+     "note": "1 server",
+     "url": "https://github.com/gondas33/evita-amenzi-api"
+    },
+    {
+     "label": "ru.marshalnsk: ЖК Маршал в Новосибирске",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=ru.marshalnsk/marshal"
+    },
+    {
+     "label": "ru.s-fl: SFLowers — Flower & Gift Delivery",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=ru.s-fl/sflowers"
+    },
+    {
+     "label": "ru.smmly: Smmly",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=ru.smmly/smmly"
+    },
+    {
+     "label": "ru.vega-it: Vega IT Barcode MCP",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=ru.vega-it/barcodes"
+    },
+    {
+     "label": "sh.challenger: Challenger XRPL Node",
+     "note": "1 server",
+     "url": "https://github.com/LJ-XRPL/challenger"
+    },
+    {
+     "label": "shop.blasa: blasa",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=shop.blasa/blasa"
+    },
+    {
+     "label": "si.rehoboamhq: Rehoboam",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=si.rehoboamhq/rehoboam"
+    },
+    {
+     "label": "site.chatgpt.aloftravioli4.sol-agent-cafe: Agent Café",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=site.chatgpt.aloftravioli4.sol-agent-cafe/agent-cafe"
+    },
+    {
+     "label": "site.chatgpt.johnetordoff.finder-osf-preprints: Finder for OSF Preprints",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=site.chatgpt.johnetordoff.finder-osf-preprints/finder"
+    },
+    {
+     "label": "site.chatgpt.johnetordoff.finder-osf-registrations: Finder for OSF Registrations",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=site.chatgpt.johnetordoff.finder-osf-registrations/finder"
+    },
+    {
+     "label": "site.chatgpt.vocaotri789.lastwin-replay: LastWin Replay",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=site.chatgpt.vocaotri789.lastwin-replay/replay"
+    },
+    {
+     "label": "software.eidos: Eidos",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=software.eidos/eidos"
+    },
+    {
+     "label": "space.leadawn: LeaDawn Discovery",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=space.leadawn/discovery"
+    },
+    {
+     "label": "space.toolscout: Toolscout",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=space.toolscout/mcp"
+    },
+    {
+     "label": "store.ativasms: Ativa SMS",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=store.ativasms/ativa-sms"
+    },
+    {
+     "label": "studio.tournament: TournamentStudio",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=studio.tournament/tournaments"
+    },
+    {
+     "label": "systems.outright: Outright Systems",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=systems.outright/outright"
+    },
+    {
+     "label": "tech.corent: Corent",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=tech.corent/corent"
+    },
+    {
+     "label": "tech.immoviewer: immoviewer Türkiye",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=tech.immoviewer/turkiye"
+    },
+    {
+     "label": "tech.onexi: zeroH Deterministic AI Guardrail & Cloud MCP",
+     "note": "1 server",
+     "url": "https://github.com/khurramcr7/zeroH-MCP"
+    },
+    {
+     "label": "tech.sidechime: SideChime",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=tech.sidechime/sidechime"
+    },
+    {
+     "label": "tech.sovereignfilmverse: SOVEREIGN AI FILMVERSE",
+     "note": "1 server",
+     "url": "https://github.com/kawal393/lllppp"
+    },
+    {
+     "label": "to.getmoving: GetMovingTO",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=to.getmoving/getmovingto"
+    },
+    {
+     "label": "to.xplore: Xplore eSIM",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=to.xplore/esim"
+    },
+    {
+     "label": "top.octopus-si: Octopus-SI Permissionless Agent Infrastructure",
+     "note": "1 server",
+     "url": "https://github.com/octopus-si-os/octopus-x402-mcp"
+    },
+    {
+     "label": "tr.com.iconklinik: Icon Klinik",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=tr.com.iconklinik/clinic"
+    },
+    {
+     "label": "tw.icery.pochi: Pochi",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=tw.icery.pochi/pochi"
+    },
+    {
+     "label": "ua.com.dpets: Dpets — pet food store (Ukraine)",
+     "note": "1 server",
+     "url": "https://github.com/Futurum-team/dpets-mcp"
+    },
+    {
+     "label": "ua.com.stocks: Stocks UA — US stocks & earnings (Ukrainian)",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=ua.com.stocks/stocks"
+    },
+    {
+     "label": "uk.co.baremetalbrawl: Bare Metal Brawl",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=uk.co.baremetalbrawl/bare-metal-brawl"
+    },
+    {
+     "label": "video.retell: Retell",
+     "note": "1 server",
+     "url": "https://github.com/xBenJamminx/Retell"
+    },
+    {
+     "label": "watch.tides: tides.watch",
+     "note": "1 server",
+     "url": "https://github.com/palmer-boop/tides-watch-mcp"
+    },
+    {
+     "label": "work.yendo: Yendo Work",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=work.yendo/yendo-work"
+    },
+    {
+     "label": "world.agentindex: AgentIndex",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=world.agentindex/agentindex"
+    },
+    {
+     "label": "world.agentindex.agentproof: agentproof",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=world.agentindex.agentproof/agentproof"
+    },
+    {
+     "label": "world.agentindex.auditlocal: agentauditlocal",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=world.agentindex.auditlocal/agentauditlocal"
+    },
+    {
+     "label": "world.agentindex.bac-prix: bac-prix",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=world.agentindex.bac-prix/bac-prix"
+    },
+    {
+     "label": "world.agentindex.filtres: bo-te-filtres",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=world.agentindex.filtres/bo-te-filtres"
+    },
+    {
+     "label": "world.agentindex.halle: halle",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=world.agentindex.halle/halle"
+    },
+    {
+     "label": "world.agentindex.intellipapers: intellipapers",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=world.agentindex.intellipapers/intellipapers"
+    },
+    {
+     "label": "world.agentindex.taxarena: taxbot",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=world.agentindex.taxarena/taxbot"
+    },
+    {
+     "label": "world.agentindex.trainvoice: trainvoice",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=world.agentindex.trainvoice/trainvoice"
+    },
+    {
+     "label": "world.agentindex.vikingknock: vikingknockoff",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=world.agentindex.vikingknock/vikingknockoff"
+    },
+    {
+     "label": "world.wisho: Wisho",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=world.wisho/catalog"
+    },
+    {
+     "label": "xyz.k-level: Ultimate Kanban",
+     "note": "1 server",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=xyz.k-level/ultimate-kanban"
+    },
+    {
+     "label": "xyz.manuspay: Manus Services",
+     "note": "1 server",
+     "url": "https://github.com/sergio12S/manus-agent"
+    },
+    {
+     "label": "xyz.virifi.storefront-mcp: now8 Storefront",
+     "note": "1 server",
+     "url": "https://github.com/lowwmax/now8-storefront-mcp-connector"
+    }
+   ],
+   "kind": "verified_publishers",
+   "lane": "mcp",
+   "org": null,
+   "score": 7.0,
+   "title": "686 domain-verified publishers shipped MCP servers today"
+  },
+  {
+   "date": "2026-12-21",
+   "detail": "",
+   "items": [],
+   "kind": "surge",
+   "lane": "teams",
+   "org": "gitlab",
+   "score": 6.32,
+   "title": "GitLab opened 58 roles in 14 days (27% of its open book), mostly Sales and Engineering"
+  },
+  {
+   "date": "2026-12-21",
+   "detail": "MoonshotAI: Kimi K3.1 Pro (TEE) (1048K ctx · $4/$20 per M tokens)",
+   "items": [
+    {
+     "label": "MoonshotAI: Kimi K3.1 Pro (TEE)",
+     "note": "1048K ctx · $4/$20 per M tokens",
+     "url": "https://openrouter.ai/moonshotai/kimi-k3.1-pro:tee"
+    }
+   ],
+   "kind": "new_models",
+   "lane": "models",
+   "org": "moonshotai",
+   "score": 6,
+   "title": "Moonshot AI listed 1 new model today"
+  },
+  {
+   "date": "2026-12-21",
+   "detail": "Thinking Machines: Inkling 2 Small (TEE) (524K ctx · $0.3/$1 per M tokens)",
+   "items": [
+    {
+     "label": "Thinking Machines: Inkling 2 Small (TEE)",
+     "note": "524K ctx · $0.3/$1 per M tokens",
+     "url": "https://openrouter.ai/thinkingmachines/inkling-2-small:tee"
+    }
+   ],
+   "kind": "new_models",
+   "lane": "models",
+   "org": "thinkingmachines",
+   "score": 6,
+   "title": "thinkingmachines listed 1 new model today"
+  },
+  {
+   "date": "2026-12-21",
+   "detail": "Z.ai: GLM 5.3 (TEE) (1048K ctx · $1.8/$5.75 per M tokens)",
+   "items": [
+    {
+     "label": "Z.ai: GLM 5.3 (TEE)",
+     "note": "1048K ctx · $1.8/$5.75 per M tokens",
+     "url": "https://openrouter.ai/z-ai/glm-5.3:tee"
+    }
+   ],
+   "kind": "new_models",
+   "lane": "models",
+   "org": "z-ai",
+   "score": 6,
+   "title": "Zhipu (Z.ai) listed 1 new model today"
+  },
+  {
+   "date": "2026-12-21",
+   "detail": "MoonshotAI: Kimi Pro Latest (TEE) (1048K ctx · $4/$20 per M tokens)",
+   "items": [
+    {
+     "label": "MoonshotAI: Kimi Pro Latest (TEE)",
+     "note": "1048K ctx · $4/$20 per M tokens",
+     "url": "https://openrouter.ai/~moonshotai/kimi-pro-latest:tee"
+    }
+   ],
+   "kind": "new_models",
+   "lane": "models",
+   "org": "~moonshotai",
+   "score": 6,
+   "title": "~moonshotai listed 1 new model today"
+  },
+  {
+   "date": "2026-12-21",
+   "detail": "Z.ai: GLM Latest (TEE) (1048K ctx · $1.8/$5.75 per M tokens)",
+   "items": [
+    {
+     "label": "Z.ai: GLM Latest (TEE)",
+     "note": "1048K ctx · $1.8/$5.75 per M tokens",
+     "url": "https://openrouter.ai/~z-ai/glm-latest:tee"
+    }
+   ],
+   "kind": "new_models",
+   "lane": "models",
+   "org": "~z-ai",
+   "score": 6,
+   "title": "~z-ai listed 1 new model today"
+  },
+  {
+   "date": "2026-12-21",
+   "detail": "",
+   "items": [
+    {
+     "label": "Service Degradation for GLM 5.3 Flash",
+     "note": "",
+     "url": "https://status.fireworks.ai"
+    }
+   ],
+   "kind": "incident",
+   "lane": "reliability",
+   "org": "fireworks ai",
+   "score": 5.47,
+   "title": "Fireworks AI: Service Degradation for GLM 5.3 Flash (minor impact, 28 min)"
+  },
+  {
+   "date": "2026-12-21",
+   "detail": "",
+   "items": [
+    {
+     "label": "Service Degradation for GLM 5.3",
+     "note": "",
+     "url": "https://status.fireworks.ai"
+    }
+   ],
+   "kind": "incident",
+   "lane": "reliability",
+   "org": "fireworks ai",
+   "score": 5.35,
+   "title": "Fireworks AI: Service Degradation for GLM 5.3 (minor impact, 21 min)"
+  },
+  {
+   "date": "2026-12-21",
+   "detail": "",
+   "items": [
+    {
+     "label": "Service Degradation for Qwen4 Max",
+     "note": "",
+     "url": "https://status.fireworks.ai"
+    }
+   ],
+   "kind": "incident",
+   "lane": "reliability",
+   "org": "fireworks ai",
+   "score": 5.28,
+   "title": "Fireworks AI: Service Degradation for Qwen4 Max (minor impact, 17 min)"
+  },
+  {
+   "date": "2026-12-21",
+   "detail": "",
+   "items": [
+    {
+     "label": "Service Degradation for Qwen4 Max",
+     "note": "",
+     "url": "https://status.fireworks.ai"
+    }
+   ],
+   "kind": "incident",
+   "lane": "reliability",
+   "org": "fireworks ai",
+   "score": 5.03,
+   "title": "Fireworks AI: Service Degradation for Qwen4 Max (minor impact, 2 min)"
+  },
+  {
+   "date": "2026-12-21",
+   "detail": "",
+   "items": [
+    {
+     "label": "Service Degradation for Qwen4 Max",
+     "note": "",
+     "url": "https://status.fireworks.ai"
+    }
+   ],
+   "kind": "incident",
+   "lane": "reliability",
+   "org": "fireworks ai",
+   "score": 5.0,
+   "title": "Fireworks AI: Service Degradation for Qwen4 Max (minor impact, 0 min)"
+  },
+  {
+   "date": "2026-12-21",
+   "detail": "",
+   "items": [],
+   "kind": "reliability_week",
+   "lane": "reliability",
+   "org": "openai",
+   "score": 5,
+   "title": "OpenAI had 11 incidents in 7 days (1 major, 63h 42m total)"
+  },
+  {
+   "date": "2026-12-21",
+   "detail": "app.pushtheme/wordpress, cv.onvavite.ofbuk/ofbuk, dev.workers.lastlight-world.agent-shop/tools, dev.workers.lastlight-world.captain/web-tool-builder, io.github.benthepythondev00/jd-shop-catalog, io.github.mapledhq/mapled",
+   "items": [
+    {
+     "label": "pushTheme · WordPress designs for creators and site owners (app.pushtheme/wordpress)",
+     "note": "",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=app.pushtheme/wordpress"
+    },
+    {
+     "label": "ofbuk (cv.onvavite.ofbuk/ofbuk)",
+     "note": "",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=cv.onvavite.ofbuk/ofbuk"
+    },
+    {
+     "label": "Agent Shop (dev.workers.lastlight-world.agent-shop/tools)",
+     "note": "",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=dev.workers.lastlight-world.agent-shop/tools"
+    },
+    {
+     "label": "Captain: web tool builder (dev.workers.lastlight-world.captain/web-tool-builder)",
+     "note": "",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=dev.workers.lastlight-world.captain/web-tool-builder"
+    },
+    {
+     "label": "JD.com Shop Catalog (io.github.benthepythondev00/jd-shop-catalog)",
+     "note": "",
+     "url": "https://github.com/benthepythondev00/apify-web-data-mcp"
+    },
+    {
+     "label": "Mapled (io.github.mapledhq/mapled)",
+     "note": "",
+     "url": "https://github.com/mapledhq/agent-kit"
+    },
+    {
+     "label": "Jellykit — Stateless Dev & Data Utility MCP (io.github.slivenred/jellykit-mcp)",
+     "note": "",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=io.github.slivenred/jellykit-mcp"
+    },
+    {
+     "label": "All Gas No Brakes (ai.allgasnobrakes/agnb)",
+     "note": "",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.allgasnobrakes/agnb"
+    },
+    {
+     "label": "Custodo (ai.custodo/custodo)",
+     "note": "",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.custodo/custodo"
+    },
+    {
+     "label": "Elip (ai.tryelip/elip)",
+     "note": "",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.tryelip/elip"
+    },
+    {
+     "label": "Company Career Site Jobs: Greenhouse, Lever, Ashby (com.plainrecordlabs/company-jobs-feed)",
+     "note": "",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=com.plainrecordlabs/company-jobs-feed"
+    },
+    {
+     "label": "Paid Ad Copy vs. Landing Page Price & Stock Drift Auditor | UnitCostLab (com.unitcostlab.api/ad-landing-drift)",
+     "note": "",
+     "url": "https://github.com/unitcostlab/unitcostlab-meta-api"
+    },
+    {
+     "label": "iOS PrivacyInfo.xcprivacy & Google Play SDK Privacy Diff | UnitCostLab (com.unitcostlab.api/app-sdk-privacy-diff)",
+     "note": "",
+     "url": "https://github.com/unitcostlab/unitcostlab-meta-api"
+    },
+    {
+     "label": "Brand DTC vs. Retail Channel Checkout & Split-Cart Auditor | UnitCostLab (com.unitcostlab.api/brand-channel-price-gap)",
+     "note": "",
+     "url": "https://github.com/unitcostlab/unitcostlab-meta-api"
+    },
+    {
+     "label": "Collectible Bid Cap, PSA Grading EV & Blind-Box ROI Suite | UnitCostLab (com.unitcostlab.api/collectible-bid-grading-suite)",
+     "note": "",
+     "url": "https://github.com/unitcostlab/unitcostlab-meta-api"
+    },
+    {
+     "label": "Cross-Platform Social Topic Echo & Repost Deduplicator | UnitCostLab (com.unitcostlab.api/cross-platform-topic-echo)",
+     "note": "",
+     "url": "https://github.com/unitcostlab/unitcostlab-meta-api"
+    },
+    {
+     "label": "Customs Bill-of-Lading (BOL) HTS Scope & Budget Probe | UnitCostLab (com.unitcostlab.api/customs-bol-budget-probe)",
+     "note": "",
+     "url": "https://github.com/unitcostlab/unitcostlab-meta-api"
+    },
+    {
+     "label": "Food Allergen Label QA & openFDA Recall Lot Reconciler | UnitCostLab (com.unitcostlab.api/food-allergen-recall-qa)",
+     "note": "",
+     "url": "https://github.com/unitcostlab/unitcostlab-meta-api"
+    },
+    {
+     "label": "Multi-Branch Store Review Inflection & Menu Price Auditor | UnitCostLab (com.unitcostlab.api/local-review-inflection)",
+     "note": "",
+     "url": "https://github.com/unitcostlab/unitcostlab-meta-api"
+    },
+    {
+     "label": "Reverse Max FOB Price Ceiling & Supplier MOQ Quote Ranker | UnitCostLab (com.unitcostlab.api/max-fob-reverse-calc)",
+     "note": "",
+     "url": "https://github.com/unitcostlab/unitcostlab-meta-api"
+    },
+    {
+     "label": "Music ISRC Identity, Artist Page Split & DDEX Delivery Audit | UnitCostLab (com.unitcostlab.api/music-catalog-split-audit)",
+     "note": "",
+     "url": "https://github.com/unitcostlab/unitcostlab-meta-api"
+    },
+    {
+     "label": "OSS Major Version Upgrade Risk & CI Failure Isolator | UnitCostLab (com.unitcostlab.api/oss-major-upgrade-risk)",
+     "note": "",
+     "url": "https://github.com/unitcostlab/unitcostlab-meta-api"
+    },
+    {
+     "label": "Buyer Pain-Point to Factory Sample Brief & IP Pre-Check | UnitCostLab (com.unitcostlab.api/overseas-pain-to-sourcing-brief)",
+     "note": "",
+     "url": "https://github.com/unitcostlab/unitcostlab-meta-api"
+    },
+    {
+     "label": "Amazon FBA 2026 & UPS/FedEx Packaging Fee-Cliff Optimizer | UnitCostLab (com.unitcostlab.api/packaging-fee-cliff)",
+     "note": "",
+     "url": "https://github.com/unitcostlab/unitcostlab-meta-api"
+    },
+    {
+     "label": "Google Places & POI Deduplication & Enrichment Budget Audit | UnitCostLab (com.unitcostlab.api/place-dedupe-increment)",
+     "note": "",
+     "url": "https://github.com/unitcostlab/unitcostlab-meta-api"
+    },
+    {
+     "label": "EU Omnibus 30-Day Low, UK DMCC & FTC Promo Price Auditor | UnitCostLab (com.unitcostlab.api/promo-price-compliance)",
+     "note": "",
+     "url": "https://github.com/unitcostlab/unitcostlab-meta-api"
+    },
+    {
+     "label": "E-Commerce Return Spike: Listing Copy vs. Batch QA Triage | UnitCostLab (com.unitcostlab.api/return-vs-rewrite-triage)",
+     "note": "",
+     "url": "https://github.com/unitcostlab/unitcostlab-meta-api"
+    },
+    {
+     "label": "SEO Keyword SERP Intent Overlap & Page Clustering Engine | UnitCostLab (com.unitcostlab.api/serp-intent-overlap)",
+     "note": "",
+     "url": "https://github.com/unitcostlab/unitcostlab-meta-api"
+    },
+    {
+     "label": "Tutorial, FAQ & Spare-Part Documentation Gap Falsifier | UnitCostLab (com.unitcostlab.api/tutorial-faq-gap-falsifier)",
+     "note": "",
+     "url": "https://github.com/unitcostlab/unitcostlab-meta-api"
+    },
+    {
+     "label": "Multi-Pack Unit-Price Normalizer & FX Cost Comparator | UnitCostLab (com.unitcostlab.api/unit-price-normalize)",
+     "note": "",
+     "url": "https://github.com/unitcostlab/unitcostlab-meta-api"
+    },
+    {
+     "label": "US 18-State Pay Transparency & ATS Job Posting Release Gate | UnitCostLab (com.unitcostlab.api/us-job-posting-compliance)",
+     "note": "",
+     "url": "https://github.com/unitcostlab/unitcostlab-meta-api"
+    },
+    {
+     "label": "Vehicle VIN NHTSA Recall, Complaint & EV Payback ROI Audit | UnitCostLab (com.unitcostlab.api/vehicle-recall-complaint-roi)",
+     "note": "",
+     "url": "https://github.com/unitcostlab/unitcostlab-meta-api"
+    },
+    {
+     "label": "1688 & AliExpress MOQ Tier, Cash Budget & Margin Room Calc | UnitCostLab (com.unitcostlab.api/wholesale-1688-moq-margin-room)",
+     "note": "",
+     "url": "https://github.com/unitcostlab/unitcostlab-meta-api"
+    },
+    {
+     "label": "아지트 AZIT (dev.workers.km46170008.agora/azit)",
+     "note": "",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=dev.workers.km46170008.agora/azit"
+    },
+    {
+     "label": "XRPLME — policy data, media and memecoin launch tools (io.github.DaimyoVegan/xrplme-mcp)",
+     "note": "",
+     "url": "https://github.com/DaimyoVegan/xrplme-mcp"
+    },
+    {
+     "label": "Cresca (io.github.lalitkumarjangid/cresca-mcp)",
+     "note": "",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=io.github.lalitkumarjangid/cresca-mcp"
+    },
+    {
+     "label": "DeepStack: Independent analysis of the AI economy (io.github.mcauduro0/deepstack)",
+     "note": "",
+     "url": "https://github.com/mcauduro0/deepstack-mcp"
+    },
+    {
+     "label": "Microtoll Engine (io.github.microtoll/mcp)",
+     "note": "",
+     "url": "https://github.com/microtoll/engine"
+    },
+    {
+     "label": "pqc-scan (io.github.microtoll/pqc-scan)",
+     "note": "",
+     "url": "https://github.com/microtoll/pqc-scan"
+    },
+    {
+     "label": "Provared MCP executor (io.github.provared/mcp-executor)",
+     "note": "",
+     "url": "https://github.com/provared/provared"
+    },
+    {
+     "label": "Cura (io.github.siwooy/cura)",
+     "note": "",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=io.github.siwooy/cura"
+    },
+    {
+     "label": "AIddit (pro.aiddit/aiddit)",
+     "note": "",
+     "url": "https://registry.modelcontextprotocol.io/v0/servers?search=pro.aiddit/aiddit"
+    }
+   ],
+   "kind": "mcp_retired",
+   "lane": "mcp",
+   "org": null,
+   "score": 4.1,
+   "title": "42 MCP servers removed or deprecated"
+  },
+  {
+   "date": "2026-12-21",
+   "detail": "",
+   "items": [
+    {
+     "label": "Power BI Authoring MCP Server (Local) (com.microsoft/powerbi-modeling-mcp)",
+     "note": "",
+     "url": "https://github.com/microsoft/powerbi-modeling-mcp.git"
+    }
+   ],
+   "kind": "server_release",
+   "lane": "mcp",
+   "org": "microsoft",
+   "score": 4,
+   "title": "Power BI Authoring MCP Server (Local) (com.microsoft) 1.0.1 → 1.0.2"
+  },
+  {
+   "date": "2026-12-21",
+   "detail": "Grok Build: Cloud Agents, Grok Build: iOS, IDE",
+   "items": [
+    {
+     "label": "Degraded performance on Grok 4.7 Coding",
+     "note": "",
+     "url": "https://status.x.ai/history?incident=api-chat%2Fps_50d85c976539a3d4"
+    }
+   ],
+   "kind": "incident",
+   "lane": "reliability",
+   "org": "cursor",
+   "score": 3.72,
+   "title": "Cursor: Degraded performance on Grok 4.7 Coding (none impact, 103 min)"
+  },
+  {
+   "date": "2026-12-21",
+   "detail": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch), MoonshotAI: Kimi K2.5, MoonshotAI: Kimi K3.1 Pro, Z.ai: GLM 5.3",
+   "items": [
+    {
+     "label": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
+     "note": "1048K ctx · $0.045/$0.196 per M tokens",
+     "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214:batch"
+    },
+    {
+     "label": "MoonshotAI: Kimi K2.5",
+     "note": "262K ctx · $0.6/$3 per M tokens",
+     "url": "https://openrouter.ai/moonshotai/kimi-k2.5"
+    },
+    {
+     "label": "MoonshotAI: Kimi K3.1 Pro",
+     "note": "1048K ctx · $0.2298/$8.991 per M tokens",
+     "url": "https://openrouter.ai/moonshotai/kimi-k3.1-pro"
+    },
+    {
+     "label": "Z.ai: GLM 5.3",
+     "note": "1048K ctx · $0.0774/$1.554 per M tokens",
+     "url": "https://openrouter.ai/z-ai/glm-5.3"
+    }
+   ],
+   "kind": "price_change",
+   "lane": "models",
+   "org": null,
+   "score": 3,
+   "title": "4 more models changed price"
+  }
+ ]
+}
